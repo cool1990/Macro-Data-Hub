@@ -1,0 +1,15 @@
+{
+ "pce_core_yoy":["dash_core_pce_2","dash_pce_yoy_2"],
+ "cpi_core_yoy":["dash_core_cpi_2","dash_cpi_2"],
+ "pce_yoy":["dash_pce_yoy_1"],
+ "cpi_yoy":["dash_cpi_1"],
+ "unrate":["fred_unrate","dash_unrate_1"],
+ "payems_diff":["dash_nfp_1"],
+ "payems_ma3":["dash_nfp_2"],
+ "payems_level":["fred_payems"],
+ "dgs2":["fred_dgs2","dash_effr_4"],
+ "dgs10":["fred_dgs10","dash_yields_1"],
+ "t10y2y":["fred_t10y2y","dash_curve_1"],
+ "nfci":["fred_nfci","dash_nfci_1"],
+ "fred_effr":["dash_effr_3"]
+}

@@ -1,0 +1,43 @@
+name: Refresh macro hub
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '37 */6 * * *'
+permissions:
+  contents: write
+concurrency: macro-hub
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: cool1990/fed-policy-explorer
+          path: .cache/fed
+          persist-credentials: false
+          sparse-checkout: |
+            public/data
+            src
+      - uses: actions/checkout@v4
+        with:
+          repository: cool1990/Invest_Dashboard_V2
+          path: .cache/invest
+          persist-credentials: false
+          sparse-checkout: |
+            data/macro
+            data/raw/fred
+            pipeline/macro
+      - run: |
+          python3 hub.py .cache/fed .cache/invest
+          python3 export.py
+          python3 -m unittest
+          git add api catalog.json comparison.json inventory.csv mapping.json
+          if ! git diff --cached --quiet; then
+            git config user.name github-actions[bot]
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m '刷新已校验数据'
+            git push
+          fi

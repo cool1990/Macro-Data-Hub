@@ -1,0 +1,282 @@
+﻿id,name,group,frequency,unit,source,start,end,count,missing
+pce_core_yoy,核心 PCE 同比,economic,monthly,%,fed-policy-explorer/PCEPILFE,1960-01-01,2026-10-01,802,12
+pce_yoy,PCE 同比,economic,monthly,%,fed-policy-explorer/PCEPI,1960-01-01,2026-10-01,802,12
+cpi_yoy,CPI 同比,economic,monthly,%,fed-policy-explorer/CPIAUCSL,1948-01-01,2026-11-01,945,14
+cpi_core_yoy,核心 CPI 同比,economic,monthly,%,fed-policy-explorer/CPILFESL,1958-01-01,2026-11-01,825,14
+unrate,失业率,economic,monthly,%,fed-policy-explorer/UNRATE,1948-01-01,2026-11-01,946,1
+payems_diff,新增非农人数,economic,monthly,千人,fed-policy-explorer/PAYEMS,1939-02-01,2026-11-01,1054,1
+payems_ma3,新增非农 3 个月均值,economic,monthly,千人,fed-policy-explorer/PAYEMS,1939-04-01,2026-11-01,1052,3
+payems_level,非农就业总人数,economic,monthly,千人,fed-policy-explorer/PAYEMS,1939-01-01,2026-11-01,1055,0
+icsa,初请失业金人数,economic,weekly,人,fed-policy-explorer/ICSA,1967-01-07,2026-12-12,3128,0
+dgs2,2 年期美债收益率,financial,daily,%,fed-policy-explorer/DGS2,1976-06-01,2026-12-11,12629,555
+dgs10,10 年期美债收益率,financial,daily,%,fed-policy-explorer/DGS10,1962-01-02,2026-12-11,16221,723
+t10y2y,10 年减 2 年期美债利差,financial,daily,百分点,fed-policy-explorer/T10Y2Y,1976-06-01,2026-12-11,12629,4315
+nfci,NFCI,financial,weekly,标准差,fed-policy-explorer/NFCI,1971-01-08,2026-12-11,2919,0
+sp500,标普 500,financial,daily,点,fed-policy-explorer/SP500,1954-01-04,2026-12-18,18365,0
+dff,联邦基金有效利率（日）,policy,daily,%,fed-policy-explorer/dff,1954-07-01,2026-12-17,18224,682
+fedfunds,联邦基金有效利率（月）,policy,monthly,%,fed-policy-explorer/fedfunds,1954-07-01,2026-11-01,869,0
+target_reconstructed,政策目标 reconstructed,policy,daily,%,fed-policy-explorer/target,1982-09-27,1994-02-03,95,0
+target_official_point,政策目标 official_point,policy,daily,%,fed-policy-explorer/target,1994-02-04,2008-12-15,60,0
+target_lower,政策目标 lower,policy,daily,%,fed-policy-explorer/target,2008-12-16,2026-12-14,35,0
+target_upper,政策目标 upper,policy,daily,%,fed-policy-explorer/target,2008-12-16,2026-12-14,35,0
+target_mid,政策目标 mid,policy,daily,%,fed-policy-explorer/target,2008-12-16,2026-12-14,35,0
+fred_gdpc1,实际 GDP,economic,quarterly,十亿 2017 年美元（年化）,Invest_Dashboard_V2/FRED/GDPC1,1947-01-01,2026-07-01,319,0
+fred_gdp,名义 GDP,economic,quarterly,十亿美元（年化）,Invest_Dashboard_V2/FRED/GDP,1947-01-01,2026-07-01,319,0
+fred_gdpnow,亚特兰大联储 GDPNow,economic,irregular,%（季环比年化）,Invest_Dashboard_V2/FRED/GDPNOW,2011-07-01,2026-10-01,62,0
+fred_pb0000031q225sbea,对私人国内购买者的实际最终销售（核心 GDP）,economic,quarterly,%（季环比年化）,Invest_Dashboard_V2/FRED/PB0000031Q225SBEA,1947-04-01,2026-07-01,318,0
+fred_dpcery2q224sbea,GDP 增速贡献：个人消费,economic,quarterly,百分点（年化）,Invest_Dashboard_V2/FRED/DPCERY2Q224SBEA,1947-04-01,2026-07-01,318,0
+fred_a007ry2q224sbea,GDP 增速贡献：固定投资,economic,quarterly,百分点（年化）,Invest_Dashboard_V2/FRED/A007RY2Q224SBEA,1947-04-01,2026-07-01,318,0
+fred_a014ry2q224sbea,GDP 增速贡献：库存变化,economic,quarterly,百分点（年化）,Invest_Dashboard_V2/FRED/A014RY2Q224SBEA,1947-04-01,2026-07-01,318,0
+fred_a822ry2q224sbea,GDP 增速贡献：政府消费与投资,economic,quarterly,百分点（年化）,Invest_Dashboard_V2/FRED/A822RY2Q224SBEA,1947-04-01,2026-07-01,318,0
+fred_a019ry2q224sbea,GDP 增速贡献：净出口,economic,quarterly,百分点（年化）,Invest_Dashboard_V2/FRED/A019RY2Q224SBEA,1947-04-01,2026-07-01,318,0
+fred_indpro,工业产出指数,economic,monthly,指数 2017=100,Invest_Dashboard_V2/FRED/INDPRO,1919-01-01,2026-11-01,1295,0
+fred_dspic96,实际可支配收入,economic,monthly,十亿 2017 年美元（年化）,Invest_Dashboard_V2/FRED/DSPIC96,1959-01-01,2026-10-01,814,0
+fred_payems,非农就业人数,economic,monthly,千人,Invest_Dashboard_V2/FRED/PAYEMS,1939-01-01,2026-11-01,1055,0
+fred_unrate,失业率,economic,monthly,%,Invest_Dashboard_V2/FRED/UNRATE,1948-01-01,2026-11-01,946,0
+fred_u6rate,U-6 失业率,economic,monthly,%,Invest_Dashboard_V2/FRED/U6RATE,1994-01-01,2026-11-01,394,0
+fred_sahmrealtime,Sahm 规则衰退指标（实时）,economic,monthly,百分点,Invest_Dashboard_V2/FRED/SAHMREALTIME,1959-12-01,2026-11-01,803,0
+fred_civpart,劳动参与率,economic,monthly,%,Invest_Dashboard_V2/FRED/CIVPART,1948-01-01,2026-11-01,946,0
+fred_unemploy,失业人数,economic,monthly,千人,Invest_Dashboard_V2/FRED/UNEMPLOY,1948-01-01,2026-11-01,946,0
+fred_jtsjol,职位空缺数（JOLTS）,economic,monthly,千个,Invest_Dashboard_V2/FRED/JTSJOL,2000-12-01,2026-10-01,311,0
+fred_jtsqur,离职率（JOLTS）,economic,monthly,%,Invest_Dashboard_V2/FRED/JTSQUR,2000-12-01,2026-10-01,311,0
+fred_ces0500000003,私人部门平均时薪,economic,monthly,美元/小时,Invest_Dashboard_V2/FRED/CES0500000003,2006-03-01,2026-11-01,249,0
+fred_icsa,首次申请失业金人数,economic,weekly,人,Invest_Dashboard_V2/FRED/ICSA,1967-01-07,2026-12-12,3128,0
+fred_ccsa,持续申请失业金人数,economic,weekly,人,Invest_Dashboard_V2/FRED/CCSA,1967-01-07,2026-12-05,3127,0
+fred_rsafs,零售和食品服务销售,economic,monthly,百万美元,Invest_Dashboard_V2/FRED/RSAFS,1992-01-01,2026-11-01,419,0
+fred_rsmvpd,零售：汽车及零部件经销商,economic,monthly,百万美元,Invest_Dashboard_V2/FRED/RSMVPD,1992-01-01,2026-11-01,419,0
+fred_rsgass,零售：加油站,economic,monthly,百万美元,Invest_Dashboard_V2/FRED/RSGASS,1992-01-01,2026-11-01,419,0
+fred_rsbmgesd,零售：建材园艺,economic,monthly,百万美元,Invest_Dashboard_V2/FRED/RSBMGESD,1992-01-01,2026-11-01,419,0
+fred_rsfsdp,零售：餐饮服务,economic,monthly,百万美元,Invest_Dashboard_V2/FRED/RSFSDP,1992-01-01,2026-11-01,419,0
+fred_pcec96,实际个人消费支出,economic,monthly,十亿 2017 年美元（年化）,Invest_Dashboard_V2/FRED/PCEC96,2007-01-01,2026-10-01,238,0
+fred_psavert,个人储蓄率,economic,monthly,%,Invest_Dashboard_V2/FRED/PSAVERT,1959-01-01,2026-10-01,814,0
+fred_totalsl,消费者信贷总额,economic,monthly,十亿美元,Invest_Dashboard_V2/FRED/TOTALSL,1943-01-01,2026-10-01,1006,0
+fred_revolsl,循环消费信贷,economic,monthly,十亿美元,Invest_Dashboard_V2/FRED/REVOLSL,1968-01-01,2026-10-01,706,0
+fred_drcclacbs,信用卡贷款拖欠率（商业银行）,economic,quarterly,%,Invest_Dashboard_V2/FRED/DRCCLACBS,1991-01-01,2026-07-01,143,0
+fred_dgorder,耐用品新订单,economic,monthly,百万美元,Invest_Dashboard_V2/FRED/DGORDER,1992-02-01,2026-10-01,417,0
+fred_neworder,核心资本品新订单（非国防除飞机）,economic,monthly,百万美元,Invest_Dashboard_V2/FRED/NEWORDER,1992-02-01,2026-10-01,417,0
+fred_gacdfsa066msfrbphi,费城联储制造业：当前总体活动,economic,monthly,扩散指数,Invest_Dashboard_V2/FRED/GACDFSA066MSFRBPHI,1968-05-01,2026-12-01,704,0
+fred_gacdisa066msfrbny,纽约联储制造业：当前总体活动,economic,monthly,扩散指数,Invest_Dashboard_V2/FRED/GACDISA066MSFRBNY,2001-07-01,2026-12-01,306,0
+fred_houst,新屋开工,economic,monthly,千套（年化）,Invest_Dashboard_V2/FRED/HOUST,1959-01-01,2026-11-01,815,0
+fred_permit,建筑许可,economic,monthly,千套（年化）,Invest_Dashboard_V2/FRED/PERMIT,1960-01-01,2026-11-01,803,0
+fred_hsn1f,新屋销售,economic,monthly,千套（年化）,Invest_Dashboard_V2/FRED/HSN1F,1963-01-01,2026-10-01,766,0
+fred_msacsr,新屋库存月数,economic,monthly,月,Invest_Dashboard_V2/FRED/MSACSR,1963-01-01,2026-10-01,766,0
+fred_csushpinsa,标普 Case-Shiller 全国房价指数,economic,monthly,指数 2000-01=100,Invest_Dashboard_V2/FRED/CSUSHPINSA,1987-01-01,2026-09-01,477,0
+fred_mortgage30us,30 年期固定房贷利率,economic,weekly,%,Invest_Dashboard_V2/FRED/MORTGAGE30US,1971-04-02,2026-12-17,2908,0
+fred_pcepi,PCE 价格指数,economic,monthly,指数 2017=100,Invest_Dashboard_V2/FRED/PCEPI,1959-01-01,2026-10-01,814,0
+fred_pcepilfe,核心 PCE 价格指数,economic,monthly,指数 2017=100,Invest_Dashboard_V2/FRED/PCEPILFE,1959-01-01,2026-10-01,814,0
+fred_cpiaucsl,CPI,economic,monthly,指数 1982-84=100,Invest_Dashboard_V2/FRED/CPIAUCSL,1947-01-01,2026-11-01,958,0
+fred_cpilfesl,核心 CPI,economic,monthly,指数 1982-84=100,Invest_Dashboard_V2/FRED/CPILFESL,1957-01-01,2026-11-01,838,0
+fred_cpiufdsl,CPI 食品,economic,monthly,指数 1982-84=100,Invest_Dashboard_V2/FRED/CPIUFDSL,1947-01-01,2026-11-01,958,0
+fred_cusr0000sacl1e,CPI 核心商品（除食品与能源的商品）,economic,monthly,指数 1982-84=100,Invest_Dashboard_V2/FRED/CUSR0000SACL1E,1957-01-01,2026-11-01,838,0
+fred_cusr0000sah1,CPI 住房,economic,monthly,指数 1982-84=100,Invest_Dashboard_V2/FRED/CUSR0000SAH1,1953-01-01,2026-11-01,886,0
+fred_cusr0000sasle,CPI 服务除能源服务,economic,monthly,指数 1982-84=100,Invest_Dashboard_V2/FRED/CUSR0000SASLE,1967-01-01,2026-11-01,718,0
+fred_medcpim158sfrbcle,克利夫兰联储中位数 CPI 环比年化,economic,monthly,%,Invest_Dashboard_V2/FRED/MEDCPIM158SFRBCLE,1983-01-01,2026-11-01,527,0
+fred_medcpim159sfrbcle,克利夫兰联储中位数 CPI 同比,economic,monthly,%,Invest_Dashboard_V2/FRED/MEDCPIM159SFRBCLE,1983-12-01,2026-11-01,516,0
+fred_trmmeancpim158sfrbcle,克利夫兰联储 16% 截尾均值 CPI 环比年化,economic,monthly,%,Invest_Dashboard_V2/FRED/TRMMEANCPIM158SFRBCLE,1983-01-01,2026-11-01,527,0
+fred_trmmeancpim159sfrbcle,克利夫兰联储 16% 截尾均值 CPI 同比,economic,monthly,%,Invest_Dashboard_V2/FRED/TRMMEANCPIM159SFRBCLE,1983-12-01,2026-11-01,516,0
+fred_t5yifr,5 年后 5 年远期通胀预期,economic,daily,%,Invest_Dashboard_V2/FRED/T5YIFR,2003-01-02,2026-12-17,5994,0
+fred_t10yie,10 年盈亏平衡通胀率,financial,daily,%,Invest_Dashboard_V2/FRED/T10YIE,2003-01-02,2026-12-18,5995,0
+fred_mich,密歇根大学一年期通胀预期,economic,monthly,%,Invest_Dashboard_V2/FRED/MICH,1978-01-01,2026-10-01,586,0
+fred_pce,个人消费支出（名义）,economic,monthly,十亿美元（年化）,Invest_Dashboard_V2/FRED/PCE,1959-01-01,2026-10-01,814,0
+fred_dfxarg3m086sbea,PCE 食品价格指数,economic,monthly,指数,Invest_Dashboard_V2/FRED/DFXARG3M086SBEA,1959-01-01,2026-10-01,814,0
+fred_dfxarc1m027sbea,PCE 食品（名义）,economic,monthly,十亿美元（年化）,Invest_Dashboard_V2/FRED/DFXARC1M027SBEA,1959-01-01,2026-10-01,814,0
+fred_dnrgrg3m086sbea,PCE 能源商品与服务价格指数,economic,monthly,指数,Invest_Dashboard_V2/FRED/DNRGRG3M086SBEA,1959-01-01,2026-10-01,814,0
+fred_dnrgrc1m027sbea,PCE 能源商品与服务（名义）,economic,monthly,十亿美元（年化）,Invest_Dashboard_V2/FRED/DNRGRC1M027SBEA,1959-01-01,2026-10-01,814,0
+fred_dpccrc1m027sbea,核心 PCE（名义）,economic,monthly,十亿美元（年化）,Invest_Dashboard_V2/FRED/DPCCRC1M027SBEA,1959-01-01,2026-10-01,814,0
+fred_ia001176m,PCE 除食品、能源、住房价格指数,economic,monthly,指数,Invest_Dashboard_V2/FRED/IA001176M,1959-01-01,2026-10-01,814,0
+fred_ia001260m,PCE 服务除能源、住房价格指数（超级核心）,economic,monthly,指数,Invest_Dashboard_V2/FRED/IA001260M,1959-01-01,2026-10-01,814,0
+fred_dhsgrc1a027nbea,PCE 住房（名义，年度）,economic,annual,十亿美元,Invest_Dashboard_V2/FRED/DHSGRC1A027NBEA,1929-01-01,2025-01-01,97,0
+fred_dgdsrc1,PCE 商品（名义）,economic,monthly,十亿美元（年化）,Invest_Dashboard_V2/FRED/DGDSRC1,1959-01-01,2026-10-01,814,0
+fred_dgoerc1q027sbea,PCE 汽油及其他能源商品（名义，季度）,economic,quarterly,十亿美元（年化）,Invest_Dashboard_V2/FRED/DGOERC1Q027SBEA,1947-01-01,2026-07-01,319,0
+fred_dnrgrc1q027sbea,PCE 能源商品与服务（名义，季度）,economic,quarterly,十亿美元（年化）,Invest_Dashboard_V2/FRED/DNRGRC1Q027SBEA,1959-01-01,2026-07-01,271,0
+fred_dgdsrg3m086sbea,PCE 商品价格指数,economic,monthly,指数,Invest_Dashboard_V2/FRED/DGDSRG3M086SBEA,1959-01-01,2026-10-01,814,0
+fred_dserrg3m086sbea,PCE 服务价格指数,economic,monthly,指数,Invest_Dashboard_V2/FRED/DSERRG3M086SBEA,1959-01-01,2026-10-01,814,0
+fred_walcl,美联储总资产,liquidity,weekly,百万美元,Invest_Dashboard_V2/FRED/WALCL,2002-12-18,2026-12-16,1253,0
+fred_wdtgal,TGA（周三）,liquidity,weekly,百万美元,Invest_Dashboard_V2/FRED/WDTGAL,2002-12-18,2026-12-16,1253,0
+fred_rrpontsyd,隔夜逆回购（ON RRP）,liquidity,daily,十亿美元,Invest_Dashboard_V2/FRED/RRPONTSYD,2003-02-07,2026-12-18,3391,0
+fred_wcurcir,流通中货币,liquidity,weekly,百万美元,Invest_Dashboard_V2/FRED/WCURCIR,2002-12-18,2026-12-16,1253,0
+fred_wrbwfrbl,准备金余额（周三）,liquidity,weekly,百万美元,Invest_Dashboard_V2/FRED/WRBWFRBL,2002-12-18,2026-12-16,1253,0
+fred_sofr,SOFR,liquidity,daily,%,Invest_Dashboard_V2/FRED/SOFR,2018-04-03,2026-12-17,2175,0
+fred_iorb,准备金利率 IORB,liquidity,daily,%,Invest_Dashboard_V2/FRED/IORB,2021-07-29,2026-12-21,1972,0
+fred_ioer,超额准备金利率 IOER（2021-07 前）,liquidity,daily,%,Invest_Dashboard_V2/FRED/IOER,2008-10-09,2021-07-28,4676,0
+fred_nfci,芝加哥联储金融状况指数,financial,weekly,指数,Invest_Dashboard_V2/FRED/NFCI,1971-01-08,2026-12-11,2919,0
+fred_bamlh0a0hym2,高收益债期权调整利差,financial,daily,%,Invest_Dashboard_V2/FRED/BAMLH0A0HYM2,2023-12-19,2026-12-17,786,0
+fred_bamlc0a0cm,投资级公司债期权调整利差,financial,daily,%,Invest_Dashboard_V2/FRED/BAMLC0A0CM,2023-12-18,2026-12-16,785,0
+fred_mtsds133fms,联邦财政盈余/赤字（月）,economic,monthly,百万美元,Invest_Dashboard_V2/FRED/MTSDS133FMS,1980-10-01,2026-11-01,554,0
+fred_fyfsgda188s,联邦盈余/赤字占 GDP（财年）,economic,annual,%,Invest_Dashboard_V2/FRED/FYFSGDA188S,1929-01-01,2025-01-01,97,0
+fred_fyoigda188s,联邦利息支出占 GDP（财年）,economic,annual,%,Invest_Dashboard_V2/FRED/FYOIGDA188S,1940-01-01,2025-01-01,86,0
+fred_a091rc1q027sbea,联邦政府利息支出,economic,quarterly,十亿美元（年化）,Invest_Dashboard_V2/FRED/A091RC1Q027SBEA,1947-01-01,2026-07-01,319,0
+fred_gfdegdq188s,联邦债务占 GDP,economic,quarterly,%,Invest_Dashboard_V2/FRED/GFDEGDQ188S,1966-01-01,2026-07-01,243,0
+fred_effr,有效联邦基金利率 EFFR,policy,daily,%,Invest_Dashboard_V2/FRED/EFFR,2000-07-03,2026-12-17,6643,0
+fred_dfedtaru,联邦基金目标区间上限,policy,daily,%,Invest_Dashboard_V2/FRED/DFEDTARU,2008-12-16,2026-12-20,6579,0
+fred_dfedtarl,联邦基金目标区间下限,policy,daily,%,Invest_Dashboard_V2/FRED/DFEDTARL,2008-12-16,2026-12-17,6576,0
+fred_dgs2,2 年期国债收益率,financial,daily,%,Invest_Dashboard_V2/FRED/DGS2,1976-06-01,2026-12-18,12634,0
+fred_dgs10,10 年期国债收益率,financial,daily,%,Invest_Dashboard_V2/FRED/DGS10,1962-01-02,2026-12-18,16226,0
+fred_dfii10,10 年期实际利率（TIPS）,financial,daily,%,Invest_Dashboard_V2/FRED/DFII10,2003-01-02,2026-12-18,5995,0
+fred_t10y2y,10 年减 2 年利差,financial,daily,百分点,Invest_Dashboard_V2/FRED/T10Y2Y,1976-06-01,2026-12-18,12634,0
+fred_t10y3m,10 年减 3 个月利差,financial,daily,百分点,Invest_Dashboard_V2/FRED/T10Y3M,1982-01-04,2026-12-18,11243,0
+fred_fedtarmd,点阵图中位数（年末）,policy,annual,%,Invest_Dashboard_V2/FRED/FEDTARMD,2026-01-01,2029-01-01,4,0
+fred_fedtarmdlr,点阵图中位数（长期）,policy,irregular,%,Invest_Dashboard_V2/FRED/FEDTARMDLR,2012-01-25,2026-12-09,60,0
+fred_vixcls,VIX,financial,daily,点,Invest_Dashboard_V2/FRED/VIXCLS,1990-01-02,2026-12-17,9341,0
+dash_gdp_q_1,实际 GDP 与核心 GDP：季环比年化 · GDP 季环比年化,economic,quarterly,%,Invest_Dashboard_V2/gdp_q,1990-01-01,2026-07-01,147,0
+dash_gdp_q_2,实际 GDP 与核心 GDP：季环比年化 · 核心 GDP 季环比年化,economic,quarterly,%,Invest_Dashboard_V2/gdp_q,1990-01-01,2026-07-01,147,0
+dash_gdp_q_3,实际 GDP 与核心 GDP：季环比年化 · GDP 同比,economic,quarterly,%,Invest_Dashboard_V2/gdp_q,1990-01-01,2026-07-01,147,0
+dash_gdp_contrib_1,GDP 增速按分项贡献 · 消费,economic,quarterly,百分点,Invest_Dashboard_V2/gdp_contrib,2010-01-01,2026-07-01,67,0
+dash_gdp_contrib_2,GDP 增速按分项贡献 · 固定投资,economic,quarterly,百分点,Invest_Dashboard_V2/gdp_contrib,2010-01-01,2026-07-01,67,0
+dash_gdp_contrib_3,GDP 增速按分项贡献 · 库存,economic,quarterly,百分点,Invest_Dashboard_V2/gdp_contrib,2010-01-01,2026-07-01,67,0
+dash_gdp_contrib_4,GDP 增速按分项贡献 · 政府,economic,quarterly,百分点,Invest_Dashboard_V2/gdp_contrib,2010-01-01,2026-07-01,67,0
+dash_gdp_contrib_5,GDP 增速按分项贡献 · 净出口,economic,quarterly,百分点,Invest_Dashboard_V2/gdp_contrib,2010-01-01,2026-07-01,67,0
+dash_gdp_contrib_6,GDP 增速按分项贡献 · GDP 季环比年化,economic,quarterly,百分点,Invest_Dashboard_V2/gdp_contrib,2010-01-01,2026-07-01,67,0
+dash_gdpnow_1,GDPNow：本季度实时预测 · GDPNow,economic,quarterly,%,Invest_Dashboard_V2/gdpnow,2014-01-01,2026-10-01,52,0
+dash_gdp_a_1,实际 GDP：年度增速 · 年度增速,economic,annual,%,Invest_Dashboard_V2/gdp_a,1990-01-01,2025-01-01,36,0
+dash_indpro_1,工业产出与实际可支配收入同比 · 工业产出同比,economic,monthly,%,Invest_Dashboard_V2/indpro,1990-01-01,2026-11-01,443,0
+dash_indpro_2,工业产出与实际可支配收入同比 · 实际可支配收入同比,economic,monthly,%,Invest_Dashboard_V2/indpro,1990-01-01,2026-10-01,442,0
+dash_nfp_1,非农新增就业 · 当月新增,economic,monthly,千人,Invest_Dashboard_V2/nfp,1990-01-01,2026-11-01,443,0
+dash_nfp_2,非农新增就业 · 3 个月均值,economic,monthly,千人,Invest_Dashboard_V2/nfp,1990-01-01,2026-11-01,443,0
+dash_unrate_1,失业率 · U-3 失业率,economic,monthly,%,Invest_Dashboard_V2/unrate,1990-01-01,2026-11-01,442,0
+dash_unrate_2,失业率 · U-6 失业率,economic,monthly,%,Invest_Dashboard_V2/unrate,1994-01-01,2026-11-01,394,0
+dash_sahm_1,Sahm 规则衰退指标 · Sahm 实时,economic,monthly,百分点,Invest_Dashboard_V2/sahm,1990-01-01,2026-11-01,442,0
+dash_jolts_1,职位空缺 / 失业人数 · 空缺/失业,economic,monthly,倍,Invest_Dashboard_V2/jolts,2000-12-01,2026-10-01,310,0
+dash_jolts_lv_1,职位空缺数 · 职位空缺,economic,monthly,百万个,Invest_Dashboard_V2/jolts_lv,2000-12-01,2026-10-01,311,0
+dash_quits_1,离职率与劳动参与率 · 离职率,economic,monthly,%,Invest_Dashboard_V2/quits,2000-12-01,2026-10-01,311,0
+dash_quits_2,离职率与劳动参与率 · 劳动参与率,economic,monthly,%,Invest_Dashboard_V2/quits,1990-01-01,2026-11-01,442,0
+dash_ahe_1,平均时薪增速 · 同比,economic,monthly,%,Invest_Dashboard_V2/ahe,2007-03-01,2026-11-01,237,0
+dash_ahe_2,平均时薪增速 · 3 个月年化,economic,monthly,%,Invest_Dashboard_V2/ahe,2006-06-01,2026-11-01,246,0
+dash_claims_1,初请失业金（4 周均值） · 初请 4 周均值,economic,weekly,千人,Invest_Dashboard_V2/claims,2000-01-01,2026-12-12,1407,0
+dash_ccsa_1,续请失业金 · 续请,economic,weekly,千人,Invest_Dashboard_V2/ccsa,2000-01-01,2026-12-05,1406,0
+dash_retail_yoy_1,零售销售同比 · 零售总额,economic,monthly,%,Invest_Dashboard_V2/retail_yoy,1993-01-01,2026-11-01,407,0
+dash_retail_yoy_2,零售销售同比 · 控制组,economic,monthly,%,Invest_Dashboard_V2/retail_yoy,1993-01-01,2026-11-01,407,0
+dash_retail_mom_1,零售销售环比 · 零售总额,economic,monthly,%,Invest_Dashboard_V2/retail_mom,1992-02-01,2026-11-01,418,0
+dash_retail_mom_2,零售销售环比 · 控制组,economic,monthly,%,Invest_Dashboard_V2/retail_mom,1992-02-01,2026-11-01,418,0
+dash_real_pce_1,实际个人消费支出 · 同比,economic,monthly,%,Invest_Dashboard_V2/real_pce,2008-01-01,2026-10-01,226,0
+dash_real_pce_2,实际个人消费支出 · 环比,economic,monthly,%,Invest_Dashboard_V2/real_pce,2007-02-01,2026-10-01,237,0
+dash_saving_1,个人储蓄率 · 储蓄率,economic,monthly,%,Invest_Dashboard_V2/saving,1990-01-01,2026-10-01,442,0
+dash_credit_1,消费者信贷同比 · 消费者信贷总额,economic,monthly,%,Invest_Dashboard_V2/credit,1990-01-01,2026-10-01,442,0
+dash_credit_2,消费者信贷同比 · 循环信贷（信用卡为主）,economic,monthly,%,Invest_Dashboard_V2/credit,1990-01-01,2026-10-01,442,0
+dash_cc_delinq_1,信用卡贷款拖欠率 · 拖欠率,economic,quarterly,%,Invest_Dashboard_V2/cc_delinq,1991-01-01,2026-07-01,143,0
+dash_durables_1,耐用品订单同比（3 个月均值） · 耐用品新订单,economic,monthly,%,Invest_Dashboard_V2/durables,1993-04-01,2026-10-01,403,0
+dash_durables_2,耐用品订单同比（3 个月均值） · 核心资本品（非国防除飞机）,economic,monthly,%,Invest_Dashboard_V2/durables,1993-04-01,2026-10-01,403,0
+dash_regional_1,地区联储制造业调查 · 费城联储,economic,monthly,扩散指数,Invest_Dashboard_V2/regional,1990-01-01,2026-12-01,444,0
+dash_regional_2,地区联储制造业调查 · 纽约联储,economic,monthly,扩散指数,Invest_Dashboard_V2/regional,2001-07-01,2026-12-01,306,0
+dash_housing_starts_1,新屋开工与建筑许可 · 新屋开工,economic,monthly,千套（年化）,Invest_Dashboard_V2/housing_starts,1990-01-01,2026-11-01,443,0
+dash_housing_starts_2,新屋开工与建筑许可 · 建筑许可,economic,monthly,千套（年化）,Invest_Dashboard_V2/housing_starts,1990-01-01,2026-11-01,443,0
+dash_new_home_1,新屋销售 · 新屋销售,economic,monthly,千套（年化）,Invest_Dashboard_V2/new_home,1990-01-01,2026-10-01,442,0
+dash_home_supply_1,新屋库存月数 · 库存月数,economic,monthly,月,Invest_Dashboard_V2/home_supply,1990-01-01,2026-10-01,442,0
+dash_home_price_1,房价同比（Case-Shiller 全国） · 同比,economic,monthly,%,Invest_Dashboard_V2/home_price,1990-01-01,2026-09-01,441,0
+dash_mortgage_1,30 年期房贷利率 · 30 年固定,financial,weekly,%,Invest_Dashboard_V2/mortgage,1990-01-05,2026-12-17,1929,0
+dash_core_pce_1,核心 PCE：环比与同比 · 环比,economic,monthly,%,Invest_Dashboard_V2/core_pce,1990-01-01,2026-10-01,442,0
+dash_core_pce_2,核心 PCE：环比与同比 · 同比,economic,monthly,%,Invest_Dashboard_V2/core_pce,1990-01-01,2026-10-01,442,0
+dash_core_contrib_mom_1,核心 PCE 环比：按贡献拆分 · 核心商品,economic,monthly,百分点,Invest_Dashboard_V2/core_contrib_mom,2015-01-01,2026-10-01,142,0
+dash_core_contrib_mom_2,核心 PCE 环比：按贡献拆分 · 住房,economic,monthly,百分点,Invest_Dashboard_V2/core_contrib_mom,2015-01-01,2026-10-01,142,0
+dash_core_contrib_mom_3,核心 PCE 环比：按贡献拆分 · 超级核心,economic,monthly,百分点,Invest_Dashboard_V2/core_contrib_mom,2015-01-01,2026-10-01,142,0
+dash_core_contrib_mom_4,核心 PCE 环比：按贡献拆分 · 核心 PCE 环比,economic,monthly,百分点,Invest_Dashboard_V2/core_contrib_mom,2015-01-01,2026-10-01,142,0
+dash_core_contrib_yoy_1,核心 PCE 同比：按贡献拆分 · 核心商品,economic,monthly,百分点,Invest_Dashboard_V2/core_contrib_yoy,2005-01-01,2026-10-01,262,0
+dash_core_contrib_yoy_2,核心 PCE 同比：按贡献拆分 · 住房,economic,monthly,百分点,Invest_Dashboard_V2/core_contrib_yoy,2005-01-01,2026-10-01,262,0
+dash_core_contrib_yoy_3,核心 PCE 同比：按贡献拆分 · 超级核心,economic,monthly,百分点,Invest_Dashboard_V2/core_contrib_yoy,2005-01-01,2026-10-01,262,0
+dash_core_contrib_yoy_4,核心 PCE 同比：按贡献拆分 · 核心 PCE 同比,economic,monthly,百分点,Invest_Dashboard_V2/core_contrib_yoy,2005-01-01,2026-10-01,262,0
+dash_core_pce_ann_1,核心 PCE 年化动能 · 3 个月年化,economic,monthly,%,Invest_Dashboard_V2/core_pce_ann,1990-01-01,2026-10-01,442,0
+dash_core_pce_ann_2,核心 PCE 年化动能 · 6 个月年化,economic,monthly,%,Invest_Dashboard_V2/core_pce_ann,1990-01-01,2026-10-01,442,0
+dash_core_pce_ann_3,核心 PCE 年化动能 · 同比,economic,monthly,%,Invest_Dashboard_V2/core_pce_ann,1990-01-01,2026-10-01,442,0
+dash_supercore_ann_1,超级核心 PCE 年化动能 · 3 个月年化,economic,monthly,%,Invest_Dashboard_V2/supercore_ann,1990-01-01,2026-10-01,442,0
+dash_supercore_ann_2,超级核心 PCE 年化动能 · 6 个月年化,economic,monthly,%,Invest_Dashboard_V2/supercore_ann,1990-01-01,2026-10-01,442,0
+dash_supercore_ann_3,超级核心 PCE 年化动能 · 同比,economic,monthly,%,Invest_Dashboard_V2/supercore_ann,1990-01-01,2026-10-01,442,0
+dash_supercore_1,超级核心与商品、服务价格同比 · 超级核心（服务除能源、住房）,economic,monthly,%,Invest_Dashboard_V2/supercore,1990-01-01,2026-10-01,442,0
+dash_supercore_2,超级核心与商品、服务价格同比 · 超级核心 3 个月年化,economic,monthly,%,Invest_Dashboard_V2/supercore,1990-01-01,2026-10-01,442,0
+dash_supercore_3,超级核心与商品、服务价格同比 · PCE 商品,economic,monthly,%,Invest_Dashboard_V2/supercore,1990-01-01,2026-10-01,442,0
+dash_supercore_4,超级核心与商品、服务价格同比 · PCE 服务,economic,monthly,%,Invest_Dashboard_V2/supercore,1990-01-01,2026-10-01,442,0
+dash_core_cpi_1,核心 CPI：环比与同比 · 环比,economic,monthly,%,Invest_Dashboard_V2/core_cpi,1990-01-01,2026-11-01,441,0
+dash_core_cpi_2,核心 CPI：环比与同比 · 同比,economic,monthly,%,Invest_Dashboard_V2/core_cpi,1990-01-01,2026-11-01,441,0
+dash_cpi_core_contrib_mom_1,核心 CPI 环比：按贡献拆分 · 核心商品,economic,monthly,百分点,Invest_Dashboard_V2/cpi_core_contrib_mom,2020-01-01,2026-11-01,81,0
+dash_cpi_core_contrib_mom_2,核心 CPI 环比：按贡献拆分 · 住房,economic,monthly,百分点,Invest_Dashboard_V2/cpi_core_contrib_mom,2020-01-01,2026-11-01,81,0
+dash_cpi_core_contrib_mom_3,核心 CPI 环比：按贡献拆分 · 超级核心,economic,monthly,百分点,Invest_Dashboard_V2/cpi_core_contrib_mom,2020-01-01,2026-11-01,81,0
+dash_cpi_core_contrib_mom_4,核心 CPI 环比：按贡献拆分 · 核心 CPI 环比,economic,monthly,百分点,Invest_Dashboard_V2/cpi_core_contrib_mom,2015-01-01,2026-11-01,141,0
+dash_cpi_core_contrib_yoy_1,核心 CPI 同比：按贡献拆分 · 核心商品,economic,monthly,百分点,Invest_Dashboard_V2/cpi_core_contrib_yoy,2020-01-01,2026-11-01,81,0
+dash_cpi_core_contrib_yoy_2,核心 CPI 同比：按贡献拆分 · 住房,economic,monthly,百分点,Invest_Dashboard_V2/cpi_core_contrib_yoy,2020-01-01,2026-11-01,81,0
+dash_cpi_core_contrib_yoy_3,核心 CPI 同比：按贡献拆分 · 超级核心,economic,monthly,百分点,Invest_Dashboard_V2/cpi_core_contrib_yoy,2020-01-01,2026-11-01,81,0
+dash_cpi_core_contrib_yoy_4,核心 CPI 同比：按贡献拆分 · 核心 CPI 同比,economic,monthly,百分点,Invest_Dashboard_V2/cpi_core_contrib_yoy,2015-01-01,2026-11-01,141,0
+dash_core_cpi_ann_1,核心 CPI 年化动能 · 3 个月年化,economic,monthly,%,Invest_Dashboard_V2/core_cpi_ann,1990-01-01,2026-11-01,441,0
+dash_core_cpi_ann_2,核心 CPI 年化动能 · 6 个月年化,economic,monthly,%,Invest_Dashboard_V2/core_cpi_ann,1990-01-01,2026-11-01,441,0
+dash_core_cpi_ann_3,核心 CPI 年化动能 · 同比,economic,monthly,%,Invest_Dashboard_V2/core_cpi_ann,1990-01-01,2026-11-01,441,0
+dash_cpi_supercore_ann_1,超级核心 CPI 年化动能 · 3 个月年化,economic,monthly,%,Invest_Dashboard_V2/cpi_supercore_ann,2020-03-01,2026-11-01,77,0
+dash_cpi_supercore_ann_2,超级核心 CPI 年化动能 · 6 个月年化,economic,monthly,%,Invest_Dashboard_V2/cpi_supercore_ann,2020-06-01,2026-11-01,71,0
+dash_cpi_supercore_ann_3,超级核心 CPI 年化动能 · 同比,economic,monthly,%,Invest_Dashboard_V2/cpi_supercore_ann,2020-12-01,2026-11-01,59,0
+dash_pce_yoy_1,PCE 与核心 PCE 同比 · PCE,economic,monthly,%,Invest_Dashboard_V2/pce_yoy,1990-01-01,2026-10-01,442,0
+dash_pce_yoy_2,PCE 与核心 PCE 同比 · 核心 PCE,economic,monthly,%,Invest_Dashboard_V2/pce_yoy,1990-01-01,2026-10-01,442,0
+dash_pce_mom_1,PCE 与核心 PCE 环比 · PCE,economic,monthly,%,Invest_Dashboard_V2/pce_mom,1990-01-01,2026-10-01,442,0
+dash_pce_mom_2,PCE 与核心 PCE 环比 · 核心 PCE,economic,monthly,%,Invest_Dashboard_V2/pce_mom,1990-01-01,2026-10-01,442,0
+dash_pce_contrib_mom_1,PCE 环比：按贡献拆分 · 食品,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_mom,2015-01-01,2026-10-01,142,0
+dash_pce_contrib_mom_2,PCE 环比：按贡献拆分 · 能源,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_mom,2015-01-01,2026-10-01,142,0
+dash_pce_contrib_mom_3,PCE 环比：按贡献拆分 · 核心商品,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_mom,2015-01-01,2026-10-01,142,0
+dash_pce_contrib_mom_4,PCE 环比：按贡献拆分 · 住房,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_mom,2015-01-01,2026-10-01,142,0
+dash_pce_contrib_mom_5,PCE 环比：按贡献拆分 · 超级核心,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_mom,2015-01-01,2026-10-01,142,0
+dash_pce_contrib_mom_6,PCE 环比：按贡献拆分 · PCE 环比,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_mom,2015-01-01,2026-10-01,142,0
+dash_pce_contrib_yoy_1,PCE 同比：按贡献拆分 · 食品,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_yoy,2005-01-01,2026-10-01,262,0
+dash_pce_contrib_yoy_2,PCE 同比：按贡献拆分 · 能源,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_yoy,2005-01-01,2026-10-01,262,0
+dash_pce_contrib_yoy_3,PCE 同比：按贡献拆分 · 核心商品,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_yoy,2005-01-01,2026-10-01,262,0
+dash_pce_contrib_yoy_4,PCE 同比：按贡献拆分 · 住房,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_yoy,2005-01-01,2026-10-01,262,0
+dash_pce_contrib_yoy_5,PCE 同比：按贡献拆分 · 超级核心,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_yoy,2005-01-01,2026-10-01,262,0
+dash_pce_contrib_yoy_6,PCE 同比：按贡献拆分 · PCE 同比,economic,monthly,百分点,Invest_Dashboard_V2/pce_contrib_yoy,2005-01-01,2026-10-01,262,0
+dash_cpi_1,CPI 与核心 CPI 同比 · CPI,economic,monthly,%,Invest_Dashboard_V2/cpi,1990-01-01,2026-11-01,441,0
+dash_cpi_2,CPI 与核心 CPI 同比 · 核心 CPI,economic,monthly,%,Invest_Dashboard_V2/cpi,1990-01-01,2026-11-01,441,0
+dash_cpi_mom_1,CPI 与核心 CPI 环比 · CPI 环比,economic,monthly,%,Invest_Dashboard_V2/cpi_mom,1990-01-01,2026-11-01,441,0
+dash_cpi_mom_2,CPI 与核心 CPI 环比 · 核心 CPI 环比,economic,monthly,%,Invest_Dashboard_V2/cpi_mom,1990-01-01,2026-11-01,441,0
+dash_cpi_ann_1,CPI 年化动能 · 3 个月年化,economic,monthly,%,Invest_Dashboard_V2/cpi_ann,1990-01-01,2026-11-01,441,0
+dash_cpi_ann_2,CPI 年化动能 · 6 个月年化,economic,monthly,%,Invest_Dashboard_V2/cpi_ann,1990-01-01,2026-11-01,441,0
+dash_cpi_ann_3,CPI 年化动能 · 同比,economic,monthly,%,Invest_Dashboard_V2/cpi_ann,1990-01-01,2026-11-01,441,0
+dash_cpi_contrib_mom_1,CPI 环比：食品、能源、核心 · 食品,economic,monthly,百分点,Invest_Dashboard_V2/cpi_contrib_mom,2020-01-01,2026-11-01,81,0
+dash_cpi_contrib_mom_2,CPI 环比：食品、能源、核心 · 能源,economic,monthly,百分点,Invest_Dashboard_V2/cpi_contrib_mom,2020-01-01,2026-11-01,81,0
+dash_cpi_contrib_mom_3,CPI 环比：食品、能源、核心 · 核心,economic,monthly,百分点,Invest_Dashboard_V2/cpi_contrib_mom,2020-01-01,2026-11-01,81,0
+dash_cpi_contrib_mom_4,CPI 环比：食品、能源、核心 · CPI 环比,economic,monthly,百分点,Invest_Dashboard_V2/cpi_contrib_mom,2015-01-01,2026-11-01,141,0
+dash_cpi_cleveland_1,克利夫兰联储：中位数与 16% 截尾均值 · 中位数环比年化,economic,monthly,%,Invest_Dashboard_V2/cpi_cleveland,1990-01-01,2026-11-01,443,0
+dash_cpi_cleveland_2,克利夫兰联储：中位数与 16% 截尾均值 · 中位数同比,economic,monthly,%,Invest_Dashboard_V2/cpi_cleveland,1990-01-01,2026-11-01,443,0
+dash_cpi_cleveland_3,克利夫兰联储：中位数与 16% 截尾均值 · 16% 截尾均值环比年化,economic,monthly,%,Invest_Dashboard_V2/cpi_cleveland,1990-01-01,2026-11-01,443,0
+dash_cpi_cleveland_4,克利夫兰联储：中位数与 16% 截尾均值 · 16% 截尾均值同比,economic,monthly,%,Invest_Dashboard_V2/cpi_cleveland,1990-01-01,2026-11-01,443,0
+dash_zori_1,Zillow ZORI 新租约租金 · 同比,economic,monthly,%,Invest_Dashboard_V2/zori,2016-01-01,2026-11-01,131,0
+dash_zori_2,Zillow ZORI 新租约租金 · 环比,economic,monthly,%,Invest_Dashboard_V2/zori,2015-02-01,2026-11-01,142,0
+dash_expect_1,通胀预期 · 5y5y 远期,economic,weekly,%,Invest_Dashboard_V2/expect,2003-01-03,2026-12-17,1251,0
+dash_expect_2,通胀预期 · 10 年盈亏平衡,economic,weekly,%,Invest_Dashboard_V2/expect,2003-01-03,2026-12-18,1251,0
+dash_expect_3,通胀预期 · 密歇根一年期,economic,monthly,%,Invest_Dashboard_V2/expect,1990-01-01,2026-10-01,442,0
+dash_reserves_stack_1,美联储负债结构：准备金从哪里来 · 准备金,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_stack,2008-01-02,2026-12-16,990,0
+dash_reserves_stack_2,美联储负债结构：准备金从哪里来 · ON RRP,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_stack,2008-01-02,2026-12-16,990,0
+dash_reserves_stack_3,美联储负债结构：准备金从哪里来 · TGA,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_stack,2008-01-02,2026-12-16,990,0
+dash_reserves_stack_4,美联储负债结构：准备金从哪里来 · 流通中货币,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_stack,2008-01-02,2026-12-16,990,0
+dash_reserves_stack_5,美联储负债结构：准备金从哪里来 · 其他负债与资本,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_stack,2008-01-02,2026-12-16,990,0
+dash_reserves_chg_1,准备金 4 周变化：按来源拆分 · 总资产,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_chg,2019-01-02,2026-12-16,416,0
+dash_reserves_chg_2,准备金 4 周变化：按来源拆分 · ON RRP（取负）,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_chg,2019-01-02,2026-12-16,416,0
+dash_reserves_chg_3,准备金 4 周变化：按来源拆分 · TGA（取负）,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_chg,2019-01-02,2026-12-16,416,0
+dash_reserves_chg_4,准备金 4 周变化：按来源拆分 · 流通中货币（取负）,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_chg,2019-01-02,2026-12-16,416,0
+dash_reserves_chg_5,准备金 4 周变化：按来源拆分 · 其他（取负）,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_chg,2019-01-02,2026-12-16,416,0
+dash_reserves_chg_6,准备金 4 周变化：按来源拆分 · 准备金变化,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_chg,2019-01-02,2026-12-16,416,0
+dash_reserves_lv_1,准备金余额 · 准备金（周三）,liquidity,weekly,十亿美元,Invest_Dashboard_V2/reserves_lv,2008-01-02,2026-12-16,990,0
+dash_sofr_iorb_1,SOFR − IORB 与 EFFR − IORB · SOFR − IORB,liquidity,weekly,基点,Invest_Dashboard_V2/sofr_iorb,2018-04-06,2026-12-17,455,0
+dash_sofr_iorb_2,SOFR − IORB 与 EFFR − IORB · EFFR − IORB,liquidity,weekly,基点,Invest_Dashboard_V2/sofr_iorb,2018-04-06,2026-12-17,455,0
+dash_nfci_1,芝加哥联储金融状况指数 NFCI · NFCI,financial,weekly,指数,Invest_Dashboard_V2/nfci,1990-01-05,2026-12-11,1928,0
+dash_hy_1,信用利差 · 高收益 OAS,financial,weekly,%,Invest_Dashboard_V2/hy,2023-12-22,2026-12-17,157,0
+dash_hy_2,信用利差 · 投资级 OAS,financial,weekly,%,Invest_Dashboard_V2/hy,2023-12-22,2026-12-16,157,0
+dash_usd_1,美元指数（DXY） · DXY,financial,weekly,指数,Invest_Dashboard_V2/usd,2006-01-06,2026-12-20,1094,0
+dash_deficit_pct_1,赤字率 · 滚动 12 个月 / 名义 GDP,fiscal,monthly,% GDP,Invest_Dashboard_V2/deficit_pct,1990-01-01,2026-11-01,443,0
+dash_deficit_pct_2,赤字率 · 财年赤字率,fiscal,annual,% GDP,Invest_Dashboard_V2/deficit_pct,1990-09-30,2025-09-30,36,0
+dash_deficit_usd_1,联邦赤字：滚动 12 个月 · 12 个月赤字,fiscal,monthly,十亿美元,Invest_Dashboard_V2/deficit_usd,1990-01-01,2026-11-01,443,0
+dash_interest_1,联邦利息支出占 GDP · 季度（年化）,fiscal,quarterly,% GDP,Invest_Dashboard_V2/interest,1990-01-01,2026-07-01,147,0
+dash_interest_2,联邦利息支出占 GDP · 财年,fiscal,annual,% GDP,Invest_Dashboard_V2/interest,1990-09-30,2025-09-30,36,0
+dash_debt_1,联邦债务占 GDP · 债务/GDP,fiscal,quarterly,% GDP,Invest_Dashboard_V2/debt,1990-01-01,2026-07-01,147,0
+dash_effr_1,EFFR、目标区间与 2 年期国债 · 目标上限,policy,weekly,%,Invest_Dashboard_V2/effr,2008-12-21,2026-12-20,940,0
+dash_effr_2,EFFR、目标区间与 2 年期国债 · 目标下限,policy,weekly,%,Invest_Dashboard_V2/effr,2008-12-21,2026-12-17,940,0
+dash_effr_3,EFFR、目标区间与 2 年期国债 · EFFR,policy,weekly,%,Invest_Dashboard_V2/effr,2000-07-07,2026-12-17,1381,0
+dash_effr_4,EFFR、目标区间与 2 年期国债 · 2 年期国债,policy,weekly,%,Invest_Dashboard_V2/effr,1990-01-05,2026-12-18,1929,0
+dash_real_policy_1,实际政策利率 · EFFR − 核心 PCE 同比,policy,monthly,%,Invest_Dashboard_V2/real_policy,2000-07-01,2026-10-01,316,0
+dash_effr_expect_hist_1,市场隐含 EFFR 的变化 · 下次会议,policy,daily,%,Invest_Dashboard_V2/effr_expect_hist,2026-10-02,2026-10-27,18,0
+dash_effr_expect_hist_2,市场隐含 EFFR 的变化 · 年底 EFFR,policy,daily,%,Invest_Dashboard_V2/effr_expect_hist,2026-09-26,2026-10-27,31,0
+dash_effr_expect_hist_3,市场隐含 EFFR 的变化 · 明年底 EFFR,policy,daily,%,Invest_Dashboard_V2/effr_expect_hist,2026-09-26,2026-10-27,31,0
+dash_two_minus_1,2 年期国债 − EFFR · 2Y − EFFR,policy,monthly,基点,Invest_Dashboard_V2/two_minus,2000-07-01,2026-12-01,318,0
+dash_curve_1,收益率曲线利差 · 10Y − 2Y,financial,weekly,百分点,Invest_Dashboard_V2/curve,1990-01-05,2026-12-18,1929,0
+dash_curve_2,收益率曲线利差 · 10Y − 3M,financial,weekly,百分点,Invest_Dashboard_V2/curve,1990-01-05,2026-12-18,1929,0
+dash_yields_1,10 年期名义与实际利率 · 10 年期国债,financial,weekly,%,Invest_Dashboard_V2/yields,1990-01-05,2026-12-18,1929,0
+dash_yields_2,10 年期名义与实际利率 · 10 年期 TIPS 实际利率,financial,weekly,%,Invest_Dashboard_V2/yields,2003-01-03,2026-12-18,1251,0
+vintage_payems_diff,新增非农人数 · 当时值,vintage,release,千人,fed-policy-explorer/ALFRED,1955-05-06,2026-12-04,862,0
+vintage_unrate,失业率 · 当时值,vintage,release,%,fed-policy-explorer/ALFRED,1960-03-15,2026-12-04,802,0
+vintage_cpi_core_yoy,核心 CPI 同比 · 当时值,vintage,release,%,fed-policy-explorer/ALFRED,1996-12-12,2026-12-10,378,1
+vintage_pce_core_yoy,核心 PCE 同比 · 当时值,vintage,release,%,fed-policy-explorer/ALFRED,2000-08-01,2026-11-25,317,1
+effr_next,下次会议后隐含 EFFR,expectations,trading_day,%,ZQ,2026-10-05,2026-12-18,54,0
+effr_year_end,今年底隐含 EFFR,expectations,trading_day,%,ZQ,2026-10-05,2026-12-18,54,0
+effr_next_year_end,明年底隐含 EFFR,expectations,trading_day,%,ZQ,2026-10-05,2026-12-18,54,0
