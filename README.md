@@ -29,3 +29,9 @@ Python 3.12 下运行 python refresh.py 再运行 python -m unittest。每 6 小
 网站构建读取 api/v1/fed/package.json 的版本、记者会日期、数量和逐文件校验值。history/meetings.json 为会议索引，history/docs/{结束日}.json 按 texts.statement 与 texts.minutes 区分已收录材料，可能只有摘录。summaries.json、statementTranslations.json、notes.json 为编辑资料。press.json 仅对应 2026-12-09 的中英对照，换届次须同步调整网站日期与校验。officials.json 保存讲话与各渠道状态。
 
 首次从公开站点迁移存档。定时任务从 FRED、纽约联储、美联储理事会和地区联储等采集，另有媒体采访。运行顺序见 .github/workflows/refresh.yml。fed/public/data 指向 api/v1/fed/history。sources.json 记录市场图表来源与日期，末位数字为序列下标。retained 表示沿用旧值，archive 表示存档。DXY 暂无自动更新。预期从 expectations.json 合并，不读取个人笔记。手工译文、摘要和新记者会需要另行更新。修改编辑资料后运行 python3 fed_export.py --offline 重建校验清单。
+
+## P2 更新
+
+本地运行 python3 sync_quotes.py 只追加完整的三项 EFFR 预期和美元指数日报观测。已有日期保留，数值更正需要人工核实。DXY 尝试 Yahoo DX-Y.NYB 日线，缺失时使用日报记录日。历史纪要每次最多回补 12 个历史 HTML 链接，失败延后七天重试。
+
+新记者会 PDF 经日期与页数检查后进入 api/v1/content/pending_press.json。译文通过核对后，配套更新 fed/press.json 与 fed/conference.json（均在 api/v1 下），保留上一版归档。cuts 为正文段落起止边界，exchanges 每组三个下标依次表示串场开始、问题开始、回答开始，均从零开始。执行 python3 fed_export.py --offline 和校验再提交。网站按元数据切换会议和纪要。

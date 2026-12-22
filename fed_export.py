@@ -52,29 +52,79 @@ def update_market(market):
         except Exception as e:
             print('::warning::',key,str(e)[:120])
             status[slot] = [key,rows[i][-1][0],'retained']
-    status['usd0'] = ['DXY',market['charts']['usd'][0][-1][0],'archive']
+    update_dollar(market,status)
     write(root/'sources.json',status)
     market['asof'] = date.today().isoformat()
 
+def update_dollar(market,status):
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    rows = market['charts']['usd'][0]
+    values = dict(rows)
+    snapshots = read(api/'dxy_observations.json')
+    for t,v in snapshots.items():
+        if t>rows[-1][0] and 50<v<200: values[t]=v
+    source = 'observation' if max(values) in snapshots else 'retained'
+    try:
+        chart = json.loads(get('https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&range=6mo'))['chart']['result'][0]
+        if chart['meta']['symbol']!='DX-Y.NYB': raise ValueError('wrong symbol')
+        ny = ZoneInfo('America/New_York')
+        daily = {}
+        for ts,v in zip(chart['timestamp'],chart['indicators']['quote'][0]['close'],strict=True):
+            day = datetime.fromtimestamp(ts,ny).date()
+            if day<datetime.now(ny).date() and v and 50<v<200:
+                daily[day.isoformat()] = round(v,4)
+        if len(daily)>=62 and max(daily)>=max(values):
+            values = daily
+            source = 'Yahoo DX-Y.NYB'
+    except Exception as exc:
+        print('::warning::DXY',str(exc)[:100])
+    market['charts']['usd'][0] = sorted(values.items())[-62:]
+    status['usd0'] = ['DXY',max(values),source]
+
 def build(live):
+    conference = read(root/'conference.json')
+    press_date = conference['date']
+    date.fromisoformat(press_date)
+    rows = read(root/'press.json')
+    starts = [a for a,b,c in conference['exchanges']]
+    cuts = conference['cuts']
+    if not (cuts[0]==0 and cuts[-1]==starts[0] and cuts==sorted(set(cuts))
+            and all(a<=b<c<end for (a,b,c),end in zip(conference['exchanges'],starts[1:]+[len(rows)]))
+            and all(en.strip() and zh.strip() for en,zh in rows)):
+        raise ValueError('invalid bilingual conference')
     market = read(root/'market.json')
     meetings = read(minutes.MEETINGS)
     directory = read(api/'content/meetings.json')
     if live:
         update_market(market)
-        for m in meetings:
+        budget = 12
+        retries = root/'minutes_retry.json'
+        failed = read(retries) if retries.exists() else {}
+        from datetime import timedelta
+        for m in reversed(meetings):
             day = m['end']
             url = directory.get('fomc-'+day,{}).get('documents',{}).get('minutes')
-            if not url or m.get('has_minutes_text'): continue
+            if m.get('has_minutes_text'): continue
+            if not url and day<'2021-01-01' and budget:
+                if failed.get(day,'')>date.today().isoformat(): continue
+                url = next((p['url'] for p in m.get('documents',[]) if p['type']=='minutes' and p['url'].endswith('.htm')),None)
+                if url: budget -= 1
+            if not url: continue
             if url != 'https://www.federalreserve.gov/monetarypolicy/fomcminutes'+day.replace('-','')+'.htm': continue
             try:
                 state, body, release = minutes.usable(m,200,get(url))
                 if state!='ok': raise ValueError(state)
+                path = minutes.DOCS/(m['id']+'.json')
+                if path.exists() and read(path)['texts'].get('minutes'): continue
                 minutes.store(m,url,body,release)
+                failed.pop(day,None)
             except Exception as e:
+                failed[day]=(date.today()+timedelta(days=7)).isoformat()
                 print('::warning::minutes',day,str(e)[:100])
+        write(retries,failed)
         write(minutes.MEETINGS,meetings)
-    market['minutes'] = directory.get('fomc-2026-12-09',{}).get('documents',{}).get('minutes',market['minutes'])
+    market['minutes'] = directory.get('fomc-'+press_date,{}).get('documents',{}).get('minutes','')
     hist = {d:v for d,*v in market['hist']}
     for q in read(api/'expectations.json'):
         hist[q['date']] = [q[k] for k in ('next','year_end','next_year_end')]
@@ -88,7 +138,7 @@ def build(live):
                   officials=len(read(root/'officials.json')['items']),press_pairs=len(read(root/'press.json')))
     files = {str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest()
              for p in sorted(root.rglob('*.json')) if p!=root/'package.json'}
-    write(root/'package.json',dict(version=1,press_date='2026-12-09',counts=counts,files=files))
+    write(root/'package.json',dict(version=1,press_date=press_date,counts=counts,files=files))
     print(counts)
 
 if __name__=='__main__': build('--offline' not in sys.argv)

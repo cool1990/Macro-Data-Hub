@@ -22,6 +22,7 @@ jobs:
           python fed/scripts/update_data.py
           python fed/scripts/officials.py
           python fed_export.py
+          (python -m pip install -q pypdf==6.10.2 && python conference_queue.py) || echo "::warning::记者会原文待重试"
           python fed/scripts/validate_snapshot.py
           python -m unittest
           git add api/v1 fed/data/snapshot
