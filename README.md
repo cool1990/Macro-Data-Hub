@@ -1,29 +1,25 @@
 # Macro Data Hub
 
-两个网站的独立宏观数据仓库。无需运行前端。每六小时从两站公开仓库读取已发布的数据，检查成功才提交。上游延迟不会被当作实时行情。现有两站仍独立运行。
+公开采集流程已独立运行。生产任务只读取官方数据源和本库上次通过校验的记录。旧站继续独立运行。当前阶段仅提供基础采集和内容索引。
 
-- [完整目录](inventory.csv) 包括原始、计算、对照和历史版本序列，不能直接相加作为独立经济指标数。
-- [公共接口目录](api/v1/catalog.json) 只发布选定子集。[对照表](aliases.json) 左侧为首选编号，右侧供校验，不保证采样频率或单位相同。
-- [交叉核验](comparison.json) 只对比重叠的有效日期，原单位差值超过 0.005001 时记录。默认保留政策网站原值，2 年、10 年和利差的 API 仅在尾部补入看板同名 FRED 日值。差异保留，不取平均。
-- [预期历史](api/v1/expectations.json) 每行一个报价日，按当时预计的下次会议、当年末、次年末排序。来源为政策站已发布的 ZQ 三档完整报价，非盘中即时利率。下次会议合约会滚动。实际 EFFR 使用 fred_effr，历史日利率用 dff，月均用 fedfunds。
-- [ALFRED 历史版本示例](api/v1/vintages/payems_diff.json) 按 cutoff 取严格早于开会日的最后记录，period 为观测月，value 为当时值。只覆盖已整理的公开版本，无日内时刻。普通序列按观测日排列，不可替代当时版本。
+## Data · 数据
 
-## 读取
+[当前指标目录](api/v1/catalog.json) · [更新记录](api/v1/status.json) · [自动任务](https://github.com/cool1990/Macro-Data-Hub/actions)
 
-以 https://raw.githubusercontent.com/cool1990/Macro-Data-Hub/main/api/v1/ 为前缀，请求 series/unrate.json。points 为日期与数值对，null 表示缺失。同比单位为百分数，非农为千人。复现研究可用提交号替换 main。
+- 17 条自动序列来自 16 个 FRED 代码。核心 CPI、核心 PCE 按相隔 12 个自然月的指数计算。新增非农采用相邻月份差额，三个月均值需要连续四个月的总量。缺月保留空值。
+- EFFR 与 SOFR 同时核对纽约联储最近五笔。DFF 沿用工作日口径，FEDFUNDS 使用官方月均。利差采用 FRED T10Y2Y，替换旧快照 1990-11-21、1991-01-29、1995-11-29 三处差异。
+- [四类历史版本](api/v1/vintages) 取 ALFRED 每个公开版本的最新观测，cutoff 为版本日，period 为所属月。会前查询仅取 cutoff 早于会议开始日的末条。普通序列日期为观测日，不推断发布时间。
+- [三档市场预期](api/v1/expectations.json) 是既有报价快照。未接入可靠的免费 ZQ 分月行情前不自动补点。实际 EFFR 不代替市场预期。
+- 接口前缀为 https://raw.githubusercontent.com/cool1990/Macro-Data-Hub/main/api/v1/ ，按编号访问 series/unrate.json。固定历史版本时用 Git 提交号替换 main。
 
-## 完整构建
+## Content · 内容
 
-使用 Python 3.11 以上，在仓库根目录执行。两个参数分别是两个站点的本地仓库路径。
+[会议索引](api/v1/content/meetings.json) 按决议日期生成 fomc-YYYY-MM-DD，关联声明、记者会、经济预测和已发布的纪要。范围从美联储当前日历起，保留滚出窗口的记录。仅含官网链接。
 
-    python3 hub.py ../fed-policy-explorer ../Invest_Dashboard_V2
-    python3 export.py
-    python3 -m unittest
+[演讲](api/v1/content/speech.json) 和 [证词](api/v1/content/testimony.json) 按官方页面文件名建立事件编号，按官网署名路径建立[人物与机构索引](api/v1/content/entities.json)。活动日期和发布时间分别保存，异常时间置空。只覆盖理事会订阅窗口及后续累积内容。
 
-完整结果在 bundle/，默认不提交。series/ 以编号分文件，fred_ 是看板原始序列，dash_ 是按图表及固定名称映射的衍生序列，mapping.json 防止列顺序改变导致错配。看板衍生序列按观测间距估算频率，方法说明来自上游。upstream_ok=false 表示上游曾报读取异常，应核对末日。reference/ 保留路径图原始快照，不作最新报价。expectations/source_records.json 保留看板记录日、可得报价日以及旧估算和 ZQ 区别，报价日未知时留空。
+## 维护
 
-## 本地补充
+Python 3.12 下运行 python refresh.py 再运行 python -m unittest。每 6 小时触发一次，单项失败保留旧版并标记 retained，其他通过校验的项目仍会提交。测试失败不发布。状态时间为 UTC 检查时间，观测日期见各文件。数据更新历史由 Git 保存。
 
-    python3 hub.py ../fed-policy-explorer ../Invest_Dashboard_V2 "$HOME/Obsidian/整理箱/日更"
-
-本地只读取宏观数据表三行数值和报价日期，同日完整三档优先，缺失不补零。该模式只更新本地完整包，禁止直接导出公开 API。云端不访问个人笔记。上游的历史修订由 Git 版本保留。新增数据源应先核对单位、日期定义、来源许可和编号映射。
+私人笔记和授权数据放在被忽略的 private/。自动任务只提交 api/v1。旧版 hub.py 只用于一次性历史盘点，export.py 只生成本地预览。根目录 [281 条序列盘点](inventory.csv)、catalog.json、mapping.json、comparison.json 和 aliases.json 是迁移前存档，不代表当前已接通的来源。

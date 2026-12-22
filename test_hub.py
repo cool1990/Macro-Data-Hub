@@ -5,8 +5,8 @@ class Tests(unittest.TestCase):
         for pts in [[],[['2026-02-30',1]],[['2020-01-01',1]]*2,[['2020-01-01',float('nan')]]]:
             with self.assertRaises(ValueError):valid(pts)
     def test_series(self):
-        for k,m in read(Path('catalog.json')).items():
-            p=read(Path('bundle/series')/(k+'.json'))['points']
+        for k,m in read(Path('api/v1/catalog.json')).items():
+            p=read(Path('api/v1/series')/(k+'.json'))['points']
             valid(p)
             self.assertEqual(m['count']+m['missing'],len(p))
     def test_vintage(self):

@@ -4,7 +4,7 @@ import shutil
 
 def export():
     base=Path('bundle')
-    api=Path('api/v1')
+    api=Path('.cache/legacy-preview')
     metadata=read(base/'catalog.json')
     ids='pce_core_yoy cpi_core_yoy unrate payems_diff payems_ma3 dgs2 dgs10 t10y2y dff fedfunds fred_effr fred_walcl fred_wdtgal fred_rrpontsyd fred_wrbwfrbl fred_sofr fred_iorb effr_next effr_year_end effr_next_year_end'.split()
     if any(r['source']=='Obsidian' for r in read(base/'expectations/quotes.json')):
