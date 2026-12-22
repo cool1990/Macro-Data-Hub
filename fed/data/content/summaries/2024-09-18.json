@@ -1,0 +1,48 @@
+{
+  "meeting_id": "2024-09-18",
+  "sections": [
+    {
+      "heading": "决策与原因",
+      "kind": "official",
+      "text": "鉴于通胀进展和风险平衡，委员会把目标区间下调 0.5 个百分点，至 4.75%–5.00%。",
+      "citations": [
+        {"doc": "statement", "quote": "decided to lower the target range for the federal funds rate by 1/2 percentage point to 4-3/4 to 5 percent"}
+      ]
+    },
+    {
+      "heading": "增长、通胀与就业",
+      "kind": "official",
+      "text": "经济活动继续以扎实速度扩张。新增就业放慢，失业率上升但仍低。通胀进一步接近 2% 目标，但仍略偏高。",
+      "citations": [
+        {"doc": "statement", "quote": "Job gains have slowed, and the unemployment rate has moved up but remains low"},
+        {"doc": "statement", "quote": "Inflation has made further progress toward the Committee's 2 percent objective but remains somewhat elevated."}
+      ]
+    },
+    {
+      "heading": "风险与指引",
+      "kind": "official",
+      "text": "委员会表示已更有信心认为通胀持续走向 2%，并判断就业与通胀目标的风险大致平衡。后续调整要看新数据、前景变化和风险平衡。缩表继续。",
+      "citations": [
+        {"doc": "statement", "quote": "has gained greater confidence that inflation is moving sustainably toward 2 percent"},
+        {"doc": "statement", "quote": "the risks to achieving its employment and inflation goals are roughly in balance"}
+      ]
+    },
+    {
+      "heading": "委员分歧",
+      "kind": "official",
+      "text": "米歇尔·鲍曼投反对票。她支持降息，但更倾向于这次只下调 0.25 个百分点。",
+      "citations": [
+        {"doc": "statement", "quote": "Voting against this action was Michelle W. Bowman, who preferred to lower the target range for the federal funds rate by 1/4 percentage point"}
+      ]
+    },
+    {
+      "heading": "研究解读",
+      "kind": "interpretation",
+      "text": "这是维持在 5.25%–5.50% 之后的第一次下调，幅度是声明写明的 50 个基点，落到 4.75%–5.00%。反对意见争的是 25 还是 50 个基点，不是要不要降。按本站规则，它开启新的降息轮次；这一轮的末次要等后来出现加息才能事后确认。",
+      "citations": [
+        {"doc": "statement", "quote": "by 1/2 percentage point to 4-3/4 to 5 percent"},
+        {"doc": "statement", "quote": "preferred to lower the target range for the federal funds rate by 1/4 percentage point"}
+      ]
+    }
+  ]
+}

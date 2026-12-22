@@ -1,0 +1,399 @@
+{
+  "items": [
+    {
+      "kind": "演讲",
+      "name": "Bowman",
+      "source": "理事会演讲",
+      "time": "2026-12-18 11:00",
+      "title": "Bowman, Opening Remarks",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm"
+    },
+    {
+      "kind": "采访",
+      "name": "John Williams",
+      "source": "路透社 · 补录",
+      "time": "2026-12-18",
+      "title": "威廉姆斯谈需求驱动的通胀与政策利率",
+      "url": "https://www.investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302"
+    },
+    {
+      "kind": "声明",
+      "name": "Governor Michael S. Barr",
+      "source": "理事会声明",
+      "time": "2026-12-17 15:30",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a1.htm"
+    },
+    {
+      "kind": "采访",
+      "name": "Austan Goolsbee",
+      "source": "CNBC",
+      "time": "2026-12-17",
+      "title": "Cyberattack Advice & Chicago Fed President Austan Goolsbee",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+    },
+    {
+      "kind": "报道",
+      "name": "Beth Hammack",
+      "source": "彭博社 · 补录",
+      "time": "2026-12-17",
+      "title": "哈马克谈 2027 年利率路径",
+      "url": "https://uk.finance.yahoo.com/news/fed-hammack-says-few-more-124836544.html/"
+    },
+    {
+      "kind": "演讲",
+      "name": "Bowman",
+      "source": "理事会演讲",
+      "time": "2026-12-16 09:00",
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Bowman",
+      "source": "理事会演讲",
+      "time": "2026-12-15 07:00",
+      "title": "Bowman, Introductory Remarks",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "John Williams",
+      "source": "纽约联储",
+      "time": "2026-12-15",
+      "title": "Undiscovered Country - FEDERAL RESERVE BANK of NEW YORK",
+      "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215"
+    },
+    {
+      "kind": "证词",
+      "name": "Bowman",
+      "source": "国会证词",
+      "time": "2026-12-14 16:00",
+      "title": "Bowman, Supervision and Regulation",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm"
+    },
+    {
+      "kind": "采访",
+      "name": "Alberto Musalem",
+      "source": "圣路易斯联储",
+      "time": "2026-12-14",
+      "title": "CNBC Interview with President Musalem, Dec. 14, 2026",
+      "url": "https://www.stlouisfed.org/from-the-president/remarks/2026/cnbc-interview-dec-14-2026"
+    },
+    {
+      "kind": "演讲",
+      "name": "Cook",
+      "source": "理事会演讲",
+      "time": "2026-12-11 14:15",
+      "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+    },
+    {
+      "kind": "证词",
+      "name": "Bowman",
+      "source": "国会证词",
+      "time": "2026-11-30 00:00",
+      "title": "Bowman, Supervision and Regulation",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Bowman",
+      "source": "理事会演讲",
+      "time": "2026-11-25 07:25",
+      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Cook",
+      "source": "理事会演讲",
+      "time": "2026-11-20 12:15",
+      "title": "Cook, The U.S. Economy in Global Context",
+      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Waller",
+      "source": "理事会演讲",
+      "time": "2026-11-20 08:25",
+      "title": "Waller, Opening Remarks",
+      "url": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Jefferson",
+      "source": "理事会演讲",
+      "time": "2026-11-19 09:25",
+      "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
+      "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Barr",
+      "source": "理事会演讲",
+      "time": "2026-11-18 13:35",
+      "title": "Barr, Investing in America’s Underserved Communities",
+      "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Waller",
+      "source": "理事会演讲",
+      "time": "2026-11-17 09:10",
+      "title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
+      "url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Beth Hammack",
+      "source": "克利夫兰联储",
+      "time": "2026-11-17",
+      "title": "Lessons from a Burning River",
+      "url": "https://www.clevelandfed.org/collections/speeches/2026/sp-20261117-lessons-from-a-burning-river"
+    },
+    {
+      "kind": "演讲",
+      "name": "Warsh",
+      "source": "理事会演讲",
+      "time": "2026-11-16 12:00",
+      "title": "Warsh, Opening Remarks",
+      "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Barr",
+      "source": "理事会演讲",
+      "time": "2026-11-16 05:00",
+      "title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
+      "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Jefferson",
+      "source": "理事会演讲",
+      "time": "2026-11-13 19:00",
+      "title": "Jefferson, New Technology, Old Questions: Productivity Puzzles  and the Macroeconomy ",
+      "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Lorie Logan",
+      "source": "达拉斯联储",
+      "time": "2026-11-13",
+      "title": "Operational readiness and bank funding: Considerations for depository institutions and the Federal Reserve - Dallasfed.org",
+      "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261113"
+    },
+    {
+      "kind": "演讲",
+      "name": "Barr",
+      "source": "理事会演讲",
+      "time": "2026-11-12 10:00",
+      "title": "Barr, American Inequality and the Future of AI ",
+      "url": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Bowman",
+      "source": "理事会演讲",
+      "time": "2026-11-10 15:30",
+      "title": "Bowman, The U.S. Economy and Considerations for Monetary Policy",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Lorie Logan",
+      "source": "达拉斯联储",
+      "time": "2026-11-10",
+      "title": "Economic and monetary policy outlook - Dallasfed.org",
+      "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261110"
+    },
+    {
+      "kind": "演讲",
+      "name": "Beth Hammack",
+      "source": "克利夫兰联储",
+      "time": "2026-11-05",
+      "title": "Reserve Currencies and Stablecoins",
+      "url": "https://www.clevelandfed.org/collections/speeches/2026/sp-20261105-reserve-currencies-and-stablecoins"
+    },
+    {
+      "kind": "演讲",
+      "name": "Lorie Logan",
+      "source": "达拉斯联储",
+      "time": "2026-10-30",
+      "title": "Remarks to Davidson College students - Dallasfed.org",
+      "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261030"
+    },
+    {
+      "kind": "演讲",
+      "name": "Lorie Logan",
+      "source": "达拉斯联储",
+      "time": "2026-10-02",
+      "title": "Welcome remarks for the Fifth Annual Workshop on the Macroeconomic Implications of Migration - Dallasfed.org",
+      "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261002"
+    },
+    {
+      "kind": "演讲",
+      "name": "Lorie Logan",
+      "source": "达拉斯联储",
+      "time": "2026-10-01",
+      "title": "Opening remarks for moderated conversation at Voices of the Eleventh District - Dallasfed.org",
+      "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261001"
+    },
+    {
+      "kind": "演讲",
+      "name": "Lorie Logan",
+      "source": "达拉斯联储",
+      "time": "2026-07-16",
+      "title": "Remarks on inflation, employment and monetary policy - Dallasfed.org",
+      "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl260716"
+    },
+    {
+      "kind": "证词",
+      "name": "Warsh",
+      "source": "国会证词",
+      "time": "2026-07-14 08:30",
+      "title": "Warsh, Semiannual Monetary Policy Report to the Congress",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/warsh20260714a.htm"
+    },
+    {
+      "kind": "证词",
+      "name": "Bowman",
+      "source": "国会证词",
+      "time": "2026-06-03 16:30",
+      "title": "Bowman, Supervision and Regulation",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20260604a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Beth Hammack",
+      "source": "克利夫兰联储",
+      "time": "2026-06-02",
+      "title": "It Takes Two to Make an Economy Go Right",
+      "url": "https://www.clevelandfed.org/collections/speeches/2026/sp-20260602-it-takes-two-to-make-an-economy-go-right"
+    },
+    {
+      "kind": "证词",
+      "name": "Guynn",
+      "source": "国会证词",
+      "time": "2026-03-25 16:30",
+      "title": "Guynn, Innovation",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/guynn20260326a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Beth Hammack",
+      "source": "克利夫兰联储",
+      "time": "2026-03-06",
+      "title": "Remarks for the Panel: On the Safe-Haven Status of the Dollar",
+      "url": "https://www.clevelandfed.org/collections/speeches/2026/sp-20260306-on-the-safe-haven-status-of-the-dollar"
+    },
+    {
+      "kind": "证词",
+      "name": "Bowman",
+      "source": "国会证词",
+      "time": "2026-02-25 18:00",
+      "title": "Bowman, Supervision and Regulation",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20260226a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Beth Hammack",
+      "source": "克利夫兰联储",
+      "time": "2026-02-10",
+      "title": "Recipe for a Thriving US Economy: Strong Banks, Patient Policy, and an Independent yet Accountable Central Bank",
+      "url": "https://www.clevelandfed.org/collections/speeches/2026/sp-20260210-recipe-for-a-thriving-us-economy"
+    },
+    {
+      "kind": "证词",
+      "name": "Bowman",
+      "source": "国会证词",
+      "time": "2025-12-02 10:00",
+      "title": "Bowman, Supervision and Regulation",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20251202a.htm"
+    },
+    {
+      "kind": "演讲",
+      "name": "Beth Hammack",
+      "source": "克利夫兰联储",
+      "time": "2025-11-20",
+      "title": "Opening Remarks",
+      "url": "https://www.clevelandfed.org/collections/speeches/2025/sp-20251120-financial-stability-conference"
+    },
+    {
+      "kind": "证词",
+      "name": "Powell",
+      "source": "国会证词",
+      "time": "2025-06-24 08:30",
+      "title": "Powell, Semiannual Monetary Policy Report to the Congress",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/powell20250624a.htm"
+    },
+    {
+      "kind": "证词",
+      "name": "Bowman",
+      "source": "国会证词",
+      "time": "2025-04-09 17:38",
+      "title": "Bowman, Nomination hearing",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20250410a.htm"
+    },
+    {
+      "kind": "证词",
+      "name": "Powell",
+      "source": "国会证词",
+      "time": "2025-02-11 10:00",
+      "title": "Powell, Semiannual Monetary Policy Report to the Congress",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/powell20250211a.htm"
+    },
+    {
+      "kind": "证词",
+      "name": "Barr",
+      "source": "国会证词",
+      "time": "2024-05-15 10:00",
+      "title": "Barr, Supervision and Regulation",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/barr20240515a.htm"
+    },
+    {
+      "kind": "证词",
+      "name": "Powell",
+      "source": "国会证词",
+      "time": "2024-03-06 08:30",
+      "title": "Powell, Semiannual Monetary Policy Report to the Congress",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/powell20240306a.htm"
+    },
+    {
+      "kind": "证词",
+      "name": "Regulation",
+      "source": "国会证词",
+      "time": "1899-12-30 16:30",
+      "title": "Regulation, Global Governance Bodies",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/gibson20240321a.htm"
+    },
+    {
+      "kind": "证词",
+      "name": "Powell",
+      "source": "国会证词",
+      "time": "1899-12-30 10:00",
+      "title": "Powell, Semiannual Monetary Policy Report to the Congress",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/powell20240709a.htm"
+    },
+    {
+      "kind": "证词",
+      "name": "Barr",
+      "source": "国会证词",
+      "time": "1899-12-30 10:00",
+      "title": "Barr, Supervision and Regulation",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/barr20241120a.htm"
+    }
+  ],
+  "status": {
+    "CNBC": "正常",
+    "克利夫兰联储": "正常",
+    "国会证词": "正常",
+    "圣路易斯联储": "正常",
+    "央行讲话库": "正常",
+    "理事会声明": "正常",
+    "理事会演讲": "正常",
+    "纽约联储": "正常",
+    "达拉斯联储": "正常"
+  }
+}

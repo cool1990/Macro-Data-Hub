@@ -1,0 +1,48 @@
+{
+  "meeting_id": "2023-07-26",
+  "sections": [
+    {
+      "heading": "决策与原因",
+      "kind": "official",
+      "text": "委员会把目标区间上调到 5.25%–5.50%。进一步收紧多少，要看已实施的累计收紧、政策影响的时滞，以及经济和金融形势。资产负债表按既有计划继续缩减。",
+      "citations": [
+        {"doc": "statement", "quote": "decided to raise the target range for the federal funds rate to 5-1/4 to 5-1/2 percent"},
+        {"doc": "statement", "quote": "cumulative tightening of monetary policy, the lags with which monetary policy affects economic activity and inflation"}
+      ]
+    },
+    {
+      "heading": "增长、通胀与就业",
+      "kind": "official",
+      "text": "近期指标显示经济活动以适度速度扩张。近月新增就业强劲，失业率保持在低位。通胀仍然偏高。",
+      "citations": [
+        {"doc": "statement", "quote": "economic activity has been expanding at a moderate pace"},
+        {"doc": "statement", "quote": "Job gains have been robust in recent months, and the unemployment rate has remained low. Inflation remains elevated."}
+      ]
+    },
+    {
+      "heading": "风险与指引",
+      "kind": "official",
+      "text": "银行业稳健有韧性。更紧的信贷条件可能压制经济活动、招聘和通胀，程度仍不确定。委员会高度关注通胀风险，并强调致力于把通胀拉回 2%。",
+      "citations": [
+        {"doc": "statement", "quote": "Tighter credit conditions for households and businesses are likely to weigh on economic activity"},
+        {"doc": "statement", "quote": "The Committee remains highly attentive to inflation risks."}
+      ]
+    },
+    {
+      "heading": "委员分歧",
+      "kind": "official",
+      "text": "声明列出的投票成员都赞成这项决定，没有写出反对票。",
+      "citations": [
+        {"doc": "statement", "quote": "Voting for the monetary policy action were Jerome H. Powell, Chair"}
+      ]
+    },
+    {
+      "heading": "研究解读",
+      "kind": "interpretation",
+      "text": "就声明本身而言，这次上调 25 个基点之后，委员会把下一步写成“还要不要继续收紧、收多少”，不再像 2022 年 3 月那样把继续上调当作基准表述。它是不是这轮加息的末次，要等后来出现反向决定才能确认；只看到这次会议时，不能提前把它标成末次。",
+      "citations": [
+        {"doc": "statement", "quote": "In determining the extent of additional policy firming that may be appropriate"}
+      ]
+    }
+  ]
+}

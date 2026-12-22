@@ -1,0 +1,56 @@
+{
+  "meeting_id": "2024-07-31",
+  "sections": [
+    {
+      "heading": "决策与原因",
+      "kind": "official",
+      "text": "委员会决定把联邦基金利率目标区间维持在 5.25%–5.50%。声明写明，在更有把握认为通胀持续走向 2% 之前，不预计下调目标区间是合适的。",
+      "citations": [
+        {"doc": "statement", "quote": "decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent"},
+        {"doc": "statement", "quote": "does not expect it will be appropriate to reduce the target range until it has gained greater confidence"}
+      ]
+    },
+    {
+      "heading": "增长、通胀与就业",
+      "kind": "official",
+      "text": "经济活动继续以扎实的速度扩张。新增就业放缓，失业率上升但仍低。通胀过去一年有所回落，但仍略偏高；近月在走向 2% 目标上又有一些进展。",
+      "citations": [
+        {"doc": "statement", "quote": "economic activity has continued to expand at a solid pace"},
+        {"doc": "statement", "quote": "Inflation has eased over the past year but remains somewhat elevated"}
+      ]
+    },
+    {
+      "heading": "风险与指引",
+      "kind": "official",
+      "text": "委员会判断就业和通胀目标的风险继续变得更加平衡，同时前景不确定，两边的风险都要关注。缩表继续。",
+      "citations": [
+        {"doc": "statement", "quote": "the risks to achieving its employment and inflation goals continue to move into better balance"}
+      ]
+    },
+    {
+      "heading": "纪要中的讨论",
+      "kind": "official",
+      "text": "纪要写到，与会者看到通胀过去一年已经放缓但仍然偏高，近月又向 2% 迈进了一些。失业率上升但仍低。这是会议讨论的记录，不是声明里的决定句。",
+      "citations": [
+        {"doc": "minutes", "quote": "Participants observed that inflation had eased over the past year but remained elevated"},
+        {"doc": "minutes", "quote": "The unemployment rate had moved up but remained low"}
+      ]
+    },
+    {
+      "heading": "委员分歧",
+      "kind": "official",
+      "text": "声明列出的成员赞成维持利率，没有写出反对票。奥斯坦·古尔斯比以候补成员身份投票。",
+      "citations": [
+        {"doc": "statement", "quote": "Austan D. Goolsbee voted as an alternate member at this meeting."}
+      ]
+    },
+    {
+      "heading": "研究解读",
+      "kind": "interpretation",
+      "text": "这是一次维持 5.25%–5.50% 不变的决定，不是降息。声明仍把“更大的信心”写成降息的条件，所以不能把这次会议读成已经开始宽松。",
+      "citations": [
+        {"doc": "statement", "quote": "decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent"}
+      ]
+    }
+  ]
+}

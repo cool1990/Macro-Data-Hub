@@ -1,0 +1,748 @@
+{
+  "counts": {
+    "link_only": 695,
+    "unverified": 6,
+    "partial": 38,
+    "source_pending": 10,
+    "complete": 155,
+    "unpublished": 1
+  },
+  "years": {
+    "1954": {
+      "meetings": 4,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 4,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1955": {
+      "meetings": 15,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 15,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1956": {
+      "meetings": 20,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 20,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1957": {
+      "meetings": 19,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 19,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1958": {
+      "meetings": 29,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 29,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1959": {
+      "meetings": 18,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 18,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1960": {
+      "meetings": 17,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 17,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1961": {
+      "meetings": 18,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 18,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1962": {
+      "meetings": 19,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 19,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1963": {
+      "meetings": 19,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 19,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1964": {
+      "meetings": 19,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 19,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1965": {
+      "meetings": 18,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 18,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1966": {
+      "meetings": 16,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 16,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1967": {
+      "meetings": 15,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 15,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1968": {
+      "meetings": 17,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 17,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1969": {
+      "meetings": 14,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 14,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1970": {
+      "meetings": 13,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 13,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1971": {
+      "meetings": 13,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 13,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1972": {
+      "meetings": 14,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 14,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1973": {
+      "meetings": 16,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 16,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1974": {
+      "meetings": 13,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 13,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1975": {
+      "meetings": 12,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 12,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1976": {
+      "meetings": 14,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 14,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1977": {
+      "meetings": 13,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 13,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1978": {
+      "meetings": 16,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 16,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1979": {
+      "meetings": 17,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 16,
+      "unpublished": 0,
+      "verification_failed": 0,
+      "unverified": 1
+    },
+    "1980": {
+      "meetings": 21,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 20,
+      "unpublished": 0,
+      "verification_failed": 0,
+      "unverified": 1
+    },
+    "1981": {
+      "meetings": 14,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 14,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1982": {
+      "meetings": 11,
+      "complete": 0,
+      "partial": 1,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 10,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1983": {
+      "meetings": 14,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 13,
+      "unpublished": 0,
+      "verification_failed": 0,
+      "unverified": 1
+    },
+    "1984": {
+      "meetings": 9,
+      "complete": 0,
+      "partial": 3,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 5,
+      "unpublished": 0,
+      "verification_failed": 0,
+      "unverified": 1
+    },
+    "1985": {
+      "meetings": 10,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 9,
+      "unpublished": 0,
+      "verification_failed": 0,
+      "unverified": 1
+    },
+    "1986": {
+      "meetings": 9,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 8,
+      "unpublished": 0,
+      "verification_failed": 0,
+      "unverified": 1
+    },
+    "1987": {
+      "meetings": 12,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 12,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1988": {
+      "meetings": 12,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 12,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1989": {
+      "meetings": 14,
+      "complete": 0,
+      "partial": 2,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 12,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1990": {
+      "meetings": 12,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 12,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1991": {
+      "meetings": 19,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 19,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1992": {
+      "meetings": 12,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 12,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1993": {
+      "meetings": 16,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 1,
+      "link_only": 15,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1994": {
+      "meetings": 13,
+      "complete": 0,
+      "partial": 6,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 7,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1995": {
+      "meetings": 11,
+      "complete": 0,
+      "partial": 3,
+      "excerpt": 0,
+      "source_pending": 3,
+      "link_only": 5,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1996": {
+      "meetings": 8,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 8,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1997": {
+      "meetings": 8,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 8,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1998": {
+      "meetings": 10,
+      "complete": 0,
+      "partial": 2,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 8,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "1999": {
+      "meetings": 8,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 8,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2000": {
+      "meetings": 8,
+      "complete": 0,
+      "partial": 6,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 2,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2001": {
+      "meetings": 13,
+      "complete": 0,
+      "partial": 1,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 12,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2002": {
+      "meetings": 8,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 8,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2003": {
+      "meetings": 13,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 1,
+      "link_only": 12,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2004": {
+      "meetings": 8,
+      "complete": 0,
+      "partial": 1,
+      "excerpt": 0,
+      "source_pending": 1,
+      "link_only": 6,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2005": {
+      "meetings": 8,
+      "complete": 0,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 8,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2006": {
+      "meetings": 8,
+      "complete": 8,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2007": {
+      "meetings": 11,
+      "complete": 8,
+      "partial": 2,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 1,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2008": {
+      "meetings": 14,
+      "complete": 10,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 1,
+      "link_only": 3,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2009": {
+      "meetings": 11,
+      "complete": 7,
+      "partial": 1,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 3,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2010": {
+      "meetings": 10,
+      "complete": 2,
+      "partial": 7,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 1,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2011": {
+      "meetings": 10,
+      "complete": 8,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 2,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2012": {
+      "meetings": 8,
+      "complete": 8,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2013": {
+      "meetings": 8,
+      "complete": 7,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 1,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2014": {
+      "meetings": 9,
+      "complete": 7,
+      "partial": 1,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 1,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2015": {
+      "meetings": 8,
+      "complete": 8,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2016": {
+      "meetings": 8,
+      "complete": 8,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2017": {
+      "meetings": 6,
+      "complete": 6,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2018": {
+      "meetings": 7,
+      "complete": 7,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2019": {
+      "meetings": 8,
+      "complete": 7,
+      "partial": 1,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2020": {
+      "meetings": 14,
+      "complete": 9,
+      "partial": 1,
+      "excerpt": 0,
+      "source_pending": 2,
+      "link_only": 1,
+      "unpublished": 1,
+      "verification_failed": 0
+    },
+    "2021": {
+      "meetings": 8,
+      "complete": 8,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2022": {
+      "meetings": 8,
+      "complete": 8,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2023": {
+      "meetings": 6,
+      "complete": 6,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2024": {
+      "meetings": 7,
+      "complete": 7,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2025": {
+      "meetings": 9,
+      "complete": 8,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 1,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    },
+    "2026": {
+      "meetings": 8,
+      "complete": 8,
+      "partial": 0,
+      "excerpt": 0,
+      "source_pending": 0,
+      "link_only": 0,
+      "unpublished": 0,
+      "verification_failed": 0
+    }
+  }
+}

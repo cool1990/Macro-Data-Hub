@@ -1,0 +1,49 @@
+{
+  "meeting_id": "2022-03-16",
+  "sections": [
+    {
+      "heading": "决策与原因",
+      "kind": "official",
+      "text": "委员会把联邦基金利率目标区间上调到 0.25%–0.50%，并预计继续上调是合适的。声明同时预计将在之后某次会议上开始缩减国债、机构债和机构抵押贷款支持证券持仓。",
+      "citations": [
+        {"doc": "statement", "quote": "decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent"},
+        {"doc": "statement", "quote": "expects to begin reducing its holdings of Treasury securities"}
+      ]
+    },
+    {
+      "heading": "增长、通胀与就业",
+      "kind": "official",
+      "text": "经济活动和就业继续走强，近月新增就业强劲，失业率明显下降。通胀仍然偏高，声明归因于疫情相关的供需失衡、能源价格上涨以及更广泛的价格压力。",
+      "citations": [
+        {"doc": "statement", "quote": "Indicators of economic activity and employment have continued to strengthen"},
+        {"doc": "statement", "quote": "Inflation remains elevated, reflecting supply and demand imbalances"}
+      ]
+    },
+    {
+      "heading": "风险与指引",
+      "kind": "official",
+      "text": "俄罗斯入侵乌克兰带来高度不确定，短期内可能进一步推高通胀并拖累经济活动。在政策立场适当收紧的前提下，委员会预计通胀回到 2%，劳动力市场保持强劲。",
+      "citations": [
+        {"doc": "statement", "quote": "in the near term the invasion and related events are likely to create additional upward pressure on inflation"},
+        {"doc": "statement", "quote": "anticipates that ongoing increases in the target range will be appropriate"}
+      ]
+    },
+    {
+      "heading": "委员分歧",
+      "kind": "official",
+      "text": "詹姆斯·布拉德投反对票，他更倾向于在这次会议上把目标区间上调 0.5 个百分点，至 0.50%–0.75%。",
+      "citations": [
+        {"doc": "statement", "quote": "Voting against this action was James Bullard, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point"}
+      ]
+    },
+    {
+      "heading": "研究解读",
+      "kind": "interpretation",
+      "text": "这是目标区间时代本轮连续上调的第一次，幅度为 25 个基点。声明把继续上调写成基准路径，但没有宣布当次就启动缩表，只是预告将在之后的会议上开始。反对票要求的是更大幅度，而不是反对收紧方向。",
+      "citations": [
+        {"doc": "statement", "quote": "decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent"},
+        {"doc": "statement", "quote": "Voting against this action was James Bullard"}
+      ]
+    }
+  ]
+}

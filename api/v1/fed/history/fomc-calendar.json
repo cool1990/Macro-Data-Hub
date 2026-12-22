@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "source_updated": "2026-12-09",
+  "note": "下次议息取自理事会公布的 FOMC 日历。会议日期在前一次会议确认前仍属暂定。静默期按会前第二个周六起算。",
+  "meetings": [
+    { "start": "2027-01-26", "end": "2027-01-27", "sep": false },
+    { "start": "2027-03-16", "end": "2027-03-17", "sep": true },
+    { "start": "2027-04-27", "end": "2027-04-28", "sep": false },
+    { "start": "2027-06-08", "end": "2027-06-09", "sep": true },
+    { "start": "2027-07-27", "end": "2027-07-28", "sep": false },
+    { "start": "2027-09-14", "end": "2027-09-15", "sep": true },
+    { "start": "2027-10-26", "end": "2027-10-27", "sep": false },
+    { "start": "2027-11-16", "end": "2027-11-17", "sep": true }
+  ]
+}

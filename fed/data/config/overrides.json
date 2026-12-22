@@ -1,0 +1,12 @@
+{
+  "events": [
+    {
+      "match_announcement_date": "2008-12-16",
+      "direction": "cut",
+      "delta_bp": null,
+      "credibility": "official",
+      "source_url": "https://www.federalreserve.gov/newsevents/press/monetary/20081216b.htm",
+      "reason": "2008-12-16 的声明只写明建立 0% 至 0.25% 的联邦基金利率目标区间，没有给出唯一的基点幅度。同页 75 个基点是贴现率下调，不是联邦基金目标的幅度。由 1% 的单一点目标改为区间时，不使用中点差充当官方降息幅度。来源：理事会声明 monetary20081216b。"
+    }
+  ]
+}

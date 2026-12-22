@@ -1,0 +1,324 @@
+[
+  {
+    "id": "2026-12-09",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+    "role": "unpublished_check",
+    "status": "http_404",
+    "imported": false
+  },
+  {
+    "id": "2026-01-28",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260128.htm",
+    "role": "required",
+    "status": "ok",
+    "release_date": "2026-02-18",
+    "paragraphs": 146,
+    "imported": true
+  },
+  {
+    "id": "2026-03-18",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260318.htm",
+    "role": "required",
+    "status": "ok",
+    "release_date": "2026-04-08",
+    "paragraphs": 120,
+    "imported": true
+  },
+  {
+    "id": "2026-04-29",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260429.htm",
+    "role": "required",
+    "status": "ok",
+    "release_date": "2026-05-20",
+    "paragraphs": 147,
+    "imported": true
+  },
+  {
+    "id": "2026-06-17",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260617.htm",
+    "role": "required",
+    "status": "ok",
+    "release_date": "2026-07-08",
+    "paragraphs": 115,
+    "imported": true
+  },
+  {
+    "id": "2026-07-29",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260729.htm",
+    "role": "required",
+    "status": "ok",
+    "release_date": "2026-08-19",
+    "paragraphs": 134,
+    "imported": true
+  },
+  {
+    "id": "2003-05-06",
+    "url": "https://www.federalreserve.gov/fomc/minutes/20030506.htm",
+    "role": "adjacent",
+    "status": "ok",
+    "release_date": null,
+    "paragraphs": 30,
+    "imported": true
+  },
+  {
+    "id": "2004-05-04",
+    "url": "https://www.federalreserve.gov/fomc/minutes/20040504.htm",
+    "role": "adjacent",
+    "status": "ok",
+    "release_date": null,
+    "paragraphs": 51,
+    "imported": true
+  },
+  {
+    "id": "2008-10-29",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20081029.htm",
+    "role": "adjacent",
+    "status": "date_mismatch",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "1998-12-22",
+    "url": "https://www.federalreserve.gov/fomc/minutes/19981222.htm",
+    "role": "adjacent",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "2001-01-31",
+    "url": "https://www.federalreserve.gov/fomc/minutes/20010131.htm",
+    "role": "adjacent",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "1997-03-25",
+    "url": "https://www.federalreserve.gov/fomc/minutes/19970325.htm",
+    "role": "turn",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "2007-10-31",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20071031.htm",
+    "role": "adjacent",
+    "status": "date_mismatch",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "2004-06-30",
+    "url": "https://www.federalreserve.gov/fomc/minutes/20040630.htm",
+    "role": "turn",
+    "status": "ok",
+    "release_date": null,
+    "paragraphs": 53,
+    "imported": true
+  },
+  {
+    "id": "2015-10-28",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20151028.htm",
+    "role": "adjacent",
+    "status": "ok",
+    "release_date": "2015-11-18",
+    "paragraphs": 108,
+    "imported": true
+  },
+  {
+    "id": "1999-08-24",
+    "url": "https://www.federalreserve.gov/fomc/minutes/19990824.htm",
+    "role": "adjacent",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "1997-02-05",
+    "url": "https://www.federalreserve.gov/fomc/minutes/19970204.htm",
+    "role": "adjacent",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "2006-05-10",
+    "url": "https://www.federalreserve.gov/fomc/minutes/20060510.htm",
+    "role": "adjacent",
+    "status": "ok",
+    "release_date": null,
+    "paragraphs": 52,
+    "imported": true
+  },
+  {
+    "id": "1999-06-30",
+    "url": "https://www.federalreserve.gov/fomc/minutes/19990629.htm",
+    "role": "turn",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "1997-05-20",
+    "url": "https://www.federalreserve.gov/fomc/minutes/19970520.htm",
+    "role": "adjacent",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "1996-01-31",
+    "url": "https://www.federalreserve.gov/fomc/minutes/19960130.htm",
+    "role": "turn",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "2003-06-25",
+    "url": "https://www.federalreserve.gov/fomc/minutes/20030625.htm",
+    "role": "turn",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "1999-05-18",
+    "url": "https://www.federalreserve.gov/fomc/minutes/19990518.htm",
+    "role": "adjacent",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "2018-11-08",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20181108.htm",
+    "role": "adjacent",
+    "status": "ok",
+    "release_date": "2026-10-09",
+    "paragraphs": 113,
+    "imported": true
+  },
+  {
+    "id": "1995-12-19",
+    "url": "https://www.federalreserve.gov/fomc/MINUTES/1995/19951219min.htm",
+    "role": "adjacent",
+    "status": "ok",
+    "release_date": null,
+    "paragraphs": 58,
+    "imported": true
+  },
+  {
+    "id": "2019-09-18",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20190918.htm",
+    "role": "adjacent",
+    "status": "ok",
+    "release_date": "2019-10-09",
+    "paragraphs": 116,
+    "imported": true
+  },
+  {
+    "id": "2016-01-27",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20160127.htm",
+    "role": "adjacent",
+    "status": "ok",
+    "release_date": "2016-02-17",
+    "paragraphs": 195,
+    "imported": true
+  },
+  {
+    "id": "1993-12-21",
+    "url": "https://www.federalreserve.gov/fomc/MINUTES/1993/19931221min.htm",
+    "role": "adjacent",
+    "status": "ok",
+    "release_date": null,
+    "paragraphs": 65,
+    "imported": true
+  },
+  {
+    "id": "2003-08-12",
+    "url": "https://www.federalreserve.gov/fomc/minutes/20030812.htm",
+    "role": "adjacent",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "2015-12-16",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20151216.htm",
+    "role": "turn",
+    "status": "ok",
+    "release_date": "2016-01-06",
+    "paragraphs": 98,
+    "imported": true
+  },
+  {
+    "id": "2000-03-21",
+    "url": "https://www.federalreserve.gov/fomc/minutes/20000321.htm",
+    "role": "adjacent",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "1996-03-26",
+    "url": "https://www.federalreserve.gov/fomc/minutes/19960326.htm",
+    "role": "adjacent",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "2004-08-10",
+    "url": "https://www.federalreserve.gov/fomc/minutes/20040810.htm",
+    "role": "adjacent",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "1998-11-17",
+    "url": "https://www.federalreserve.gov/fomc/minutes/19981117.htm",
+    "role": "turn",
+    "status": "thin",
+    "release_date": null,
+    "paragraphs": 0,
+    "imported": false
+  },
+  {
+    "id": "1995-08-22",
+    "url": "https://www.federalreserve.gov/fomc/MINUTES/1995/19950822min.htm",
+    "role": "adjacent",
+    "status": "ok",
+    "release_date": null,
+    "paragraphs": 51,
+    "imported": true
+  },
+  {
+    "id": "1994-02-04",
+    "url": "https://www.federalreserve.gov/fomc/MINUTES/1994/19940204min.htm",
+    "role": "turn",
+    "status": "ok",
+    "release_date": null,
+    "paragraphs": 151,
+    "imported": true
+  }
+]

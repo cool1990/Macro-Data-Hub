@@ -23,3 +23,9 @@
 Python 3.12 下运行 python refresh.py 再运行 python -m unittest。每 6 小时触发一次，单项失败保留旧版并标记 retained，其他通过校验的项目仍会提交。测试失败不发布。状态时间为 UTC 检查时间，观测日期见各文件。数据更新历史由 Git 保存。
 
 私人笔记和授权数据放在被忽略的 private/。自动任务只提交 api/v1。旧版 hub.py 只用于一次性历史盘点，export.py 只生成本地预览。根目录 [281 条序列盘点](inventory.csv)、catalog.json、mapping.json、comparison.json 和 aliases.json 是迁移前存档，不代表当前已接通的来源。
+
+## P1 · 美联储研究数据包
+
+网站构建读取 api/v1/fed/package.json 的版本、记者会日期、数量和逐文件校验值。history/meetings.json 为会议索引，history/docs/{结束日}.json 按 texts.statement 与 texts.minutes 区分已收录材料，可能只有摘录。summaries.json、statementTranslations.json、notes.json 为编辑资料。press.json 仅对应 2026-12-09 的中英对照，换届次须同步调整网站日期与校验。officials.json 保存讲话与各渠道状态。
+
+首次从公开站点迁移存档。定时任务从 FRED、纽约联储、美联储理事会和地区联储等采集，另有媒体采访。运行顺序见 .github/workflows/refresh.yml。fed/public/data 指向 api/v1/fed/history。sources.json 记录市场图表来源与日期，末位数字为序列下标。retained 表示沿用旧值，archive 表示存档。DXY 暂无自动更新。预期从 expectations.json 合并，不读取个人笔记。手工译文、摘要和新记者会需要另行更新。修改编辑资料后运行 python3 fed_export.py --offline 重建校验清单。

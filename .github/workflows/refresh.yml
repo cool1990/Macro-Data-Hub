@@ -19,8 +19,12 @@ jobs:
       - name: Collect and validate public sources
         run: |
           python refresh.py
+          python fed/scripts/update_data.py
+          python fed/scripts/officials.py
+          python fed_export.py
+          python fed/scripts/validate_snapshot.py
           python -m unittest
-          git add api/v1
+          git add api/v1 fed/data/snapshot
           if ! git diff --cached --quiet; then
             git config user.name github-actions[bot]
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
