@@ -37,4 +37,4 @@ Python 3.12 下运行 python refresh.py 再运行 python -m unittest。每 6 小
 新记者会 PDF 经日期与页数检查后进入 api/v1/content/pending_press.json。译文通过核对后，配套更新 fed/press.json 与 fed/conference.json（均在 api/v1 下），保留上一版归档。cuts 为正文段落起止边界，exchanges 每组三个下标依次表示串场开始、问题开始、回答开始，均从零开始。执行 python3 fed_export.py --offline 和校验再提交。网站按元数据切换会议和纪要。
 
 ## 更新频率
-每天 UTC 00:37 全量更新，其余三个时段只收集内容和处理新报价。手工触发可全量刷新。网站每四小时比较清单哈希，有变化才构建。Mac 的 daily.py 由 LaunchAgent 每天 10:30 调用，临时克隆后只提交白名单数据。只有新记者会进入队列才运行 Codex 翻译，失败保留上次版本，后续可重试。
+每天 UTC 00:37 全量更新，其余三个时段只收集内容和处理新报价。手工触发可全量刷新。网站每四小时比较清单哈希，有变化才构建。Mac 的 daily.py 由 LaunchAgent 每天 10:30 调用，临时克隆后只提交白名单数据。记者会仅采集官方原文，是否翻译和发布由人工决定。
