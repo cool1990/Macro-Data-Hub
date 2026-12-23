@@ -4,7 +4,7 @@ from datetime import date
 from pathlib import Path
 from collectors.data import get, parse, fred, prior
 
-sys.path.insert(0, 'fed/scripts')
+sys.path.insert(0, str(Path(__file__).resolve().parent/'fed/scripts'))
 import import_minutes as minutes
 
 api = Path('api/v1')
@@ -97,8 +97,15 @@ def build(live):
     meetings = read(minutes.MEETINGS)
     directory = read(api/'content/meetings.json')
     if live:
-        update_market(market)
-        budget = 12
+        if '--content' in sys.argv:
+            status = read(root/'sources.json')
+            if max(read(api/'dxy_observations.json'),default='') > market['charts']['usd'][0][-1][0]:
+                update_dollar(market,status)
+                write(root/'sources.json',status)
+            budget = 0
+        else:
+            update_market(market)
+            budget = 12
         retries = root/'minutes_retry.json'
         failed = read(retries) if retries.exists() else {}
         from datetime import timedelta

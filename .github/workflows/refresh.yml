@@ -4,7 +4,8 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '37 */6 * * *'
+    - cron: '37 0 * * *'
+    - cron: '37 6,12,18 * * *'
 permissions:
   contents: write
 concurrency: macro-hub
@@ -18,10 +19,14 @@ jobs:
           python-version: '3.12'
       - name: Collect and validate public sources
         run: |
-          python refresh.py
-          python fed/scripts/update_data.py
+          mode=--content
+          if [[ "${{ github.event.schedule }}" == "37 0 * * *" || "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            mode=
+            python fed/scripts/update_data.py
+          fi
+          python refresh.py $mode
           python fed/scripts/officials.py
-          python fed_export.py
+          python fed_export.py $mode
           (python -m pip install -q pypdf==6.10.2 && python conference_queue.py) || echo "::warning::记者会原文待重试"
           python fed/scripts/validate_snapshot.py
           python -m unittest

@@ -51,7 +51,11 @@ def run(key):
 def main():
     keys=list(data.codes)+['content/'+k for k in ('meetings','speech','testimony')]
     keys+=['vintages/'+k for k in ('payems_diff','pce_core_yoy','cpi_core_yoy','unrate')]
+    light = '--content' in sys.argv
+    if light: keys=[k for k in keys if k.startswith('content/')]
     with ThreadPoolExecutor(4) as pool:results=dict(zip(keys,pool.map(run,keys)))
+    if light:
+        results={**read(root/'status.json')['sources'],**results}
     catalog=read(root/'catalog.json')
     for key in data.codes:
         item=read(root/'series'/(key+'.json'))
