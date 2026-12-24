@@ -132,6 +132,15 @@ def build(live):
         write(retries,failed)
         write(minutes.MEETINGS,meetings)
     market['minutes'] = directory.get('fomc-'+press_date,{}).get('documents',{}).get('minutes','')
+    for key,slot,index in [('dgs2','effr',3),('dgs10','yields',0),('t10y2y','curve',0)]:
+        path = root/'history/indicators'/(key+'.json')
+        indicator = read(path)
+        series = points(key)
+        if any(v is not None and series.get(t) is None for t,v in indicator['points']):
+            raise ValueError('missing Treasury observations: '+key)
+        indicator['points'] = sorted(series.items())
+        write(path,indicator)
+        market['charts'][slot][index] = [(t,v) for t,v in indicator['points'] if v is not None][-62:]
     hist = {d:v for d,*v in market['hist']}
     for q in read(api/'expectations.json'):
         hist[q['date']] = [q[k] for k in ('next','year_end','next_year_end')]
@@ -143,6 +152,20 @@ def build(live):
     counts = {k:sum(bool(v.get(k)) for v in docs.values()) for k in ('statement','minutes')}
     counts.update(meetings=len(meetings),summaries=len(read(root/'summaries.json')),
                   officials=len(read(root/'officials.json')['items']),press_pairs=len(read(root/'press.json')))
+    meta_path = root/'history/meta.json'
+    meta = read(meta_path)
+    events = read(root/'history/events.json')
+    actions = [e for e in events if e['kind']=='action']
+    matched = sum(bool(e.get('meeting_id')) for e in actions)
+    coverage = meta['coverage']
+    coverage.update(meeting_count=len(meetings),event_count=len(events),matched_actions=matched,
+                    unmatched_actions=len(actions)-matched,statement_text=counts['statement'],minutes_text=counts['minutes'])
+    for year,row in coverage['years'].items():
+        group = [m for m in meetings if m['end'].startswith(year+'-')]
+        row.update(meetings=len(group),verified=sum(m.get('decision_status')=='verified' for m in group),
+                   statements=sum(bool(docs.get(m['id'],{}).get('statement')) for m in group),
+                   minutes=sum(bool(docs.get(m['id'],{}).get('minutes')) for m in group))
+    write(meta_path,meta)
     files = {str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest()
              for p in sorted(root.rglob('*.json')) if p!=root/'package.json'}
     write(root/'package.json',dict(version=1,press_date=press_date,counts=counts,files=files))

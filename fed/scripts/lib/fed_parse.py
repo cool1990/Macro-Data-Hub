@@ -299,18 +299,20 @@ def parse_calendar(html: str, source_url: str) -> list[dict]:
         body = section[end.end() :]
         blocks = re.split(r'(?is)<div class="[^"]*fomc-meeting"', body)
         for block in blocks[1:]:
-            month_match = re.search(r"(?is)fomc-meeting__month[\s\S]*?<strong>([A-Za-z]+)</strong>", block)
+            month_match = re.search(r"(?is)fomc-meeting__month[\s\S]*?<strong>([A-Za-z]+(?:/[A-Za-z]+)?)</strong>", block)
             date_match = re.search(r'(?is)fomc-meeting__date[^>]*>([^<]+)', block)
             if not month_match or not date_match:
                 continue
-            month = _month(month_match.group(1))
+            names = month_match.group(1).split("/")
+            months = {**{k[:3]: v for k,v in MONTHS.items()}, **MONTHS}
+            month, last = months[names[0].lower()], months[names[-1].lower()]
             raw_date = date_match.group(1).replace("*", "").strip()
             parts = re.split(r"\s*[-–]\s*", raw_date)
             day1 = int(re.search(r"\d+", parts[0]).group(0))
             day2 = int(re.search(r"\d+", parts[1]).group(0)) if len(parts) > 1 else day1
             parsed = {
                 "start": _iso(year, month, day1),
-                "end": _iso(year, month, day2),
+                "end": _iso(year + int(last < month), last, day2),
                 "kind": "scheduled",
                 "title": f"{month_match.group(1)} {raw_date} Meeting - {year}",
                 "year": year,
