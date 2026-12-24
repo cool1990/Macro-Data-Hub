@@ -168,7 +168,17 @@ def build(live):
     write(meta_path,meta)
     files = {str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest()
              for p in sorted(root.rglob('*.json')) if p!=root/'package.json'}
-    write(root/'package.json',dict(version=1,press_date=press_date,counts=counts,files=files))
+    # Generated transport only. Canonical records remain in their own files.
+    import gzip
+    initial = ['market','press','conference','officials','notes','vintages','summaries',
+               'statementTranslations','history/indicators','history/meta','history/target',
+               'history/dff','history/premeeting-macro','history/events','history/meetings',
+               'history/recessions','history/chairs','history/fedfunds','history/fomc-calendar']
+    initial.extend('history/indicators/'+k for k in ('pce_core_yoy','cpi_core_yoy','unrate','payems_diff','sp500'))
+    payload = {k+'.json':read(root/(k+'.json')) for k in initial}
+    binary = gzip.compress(json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode(),mtime=0)
+    (root/'startup.gz').write_bytes(binary)
+    write(root/'package.json',dict(version=1,startup=hashlib.sha256(binary).hexdigest(),press_date=press_date,counts=counts,files=files))
     print(counts)
 
 if __name__=='__main__': build('--offline' not in sys.argv)
